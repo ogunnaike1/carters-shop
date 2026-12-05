@@ -60,7 +60,7 @@ export function ProductCard({ product: p, ratio = "4/5", sizes = "(min-width:102
         <button type="button" onClick={quick} aria-label={`Quick add ${p.name}`} className="absolute bottom-2 right-2 flex h-11 w-11 items-center justify-center bg-burgundy text-white md:hidden"><Plus strokeWidth={1.5} className="h-[18px] w-[18px]" /></button>
       </div>
       <div className="pt-3 md:pt-[18px]">
-        <p className="meta mb-1 text-[11px] text-muted md:mb-1.5 md:text-xs">{p.type}</p>
+        <p className="meta mb-1 flex justify-between text-[11px] text-muted md:mb-1.5 md:text-xs"><span>{p.type}</span>{p.rating && <span aria-label={`Rated ${p.rating} out of 5`}>★ {p.rating.toFixed(1)}</span>}</p>
         <div className="flex items-baseline justify-between gap-3 max-md:flex-col max-md:gap-1">
           <h3 className="text-sm font-medium leading-[1.35] md:text-base"><Link href={`/products/${p.slug}`} className="transition-opacity hover:opacity-65">{p.name}</Link></h3>
           <p className="meta whitespace-nowrap text-[13px] md:text-sm">{formatPrice(p.price)}{p.compareAtPrice && <span className="ml-1.5 text-muted line-through md:ml-[6px]"><span className="sr-only">Was </span>{formatPrice(p.compareAtPrice)}</span>}</p>

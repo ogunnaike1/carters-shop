@@ -191,6 +191,14 @@
       "photographer": "DAVIDCOHEN",
       "photoUrl": "https://unsplash.com/photos/a-group-of-clocks-mounted-to-the-side-of-a-wall-nZL80Di-YAg"
     },
+    "product-arco-1": {
+      "src": "/images/products/product-arco-1.jpg",
+      "alt": "Layered wooden-ring pendant light with a lit bulb",
+      "width": 1000,
+      "height": 1333,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQGAQP/xAAfEAACAgIDAAMAAAAAAAAAAAABAgQRAAMFEiEGMUH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABYRAQEBAAAAAAAAAAAAAAAAAAASQf/aAAwDAQACEQMRAD8AlNXHsysfB1XsbNeZkqE2k0aJoN4b8OWPBSIsWXuSSFUhwysy2KoCjivyKRFlTUWMAQA7OwWh6PzJ0pLho2LI1KdiHuooMpo4tMddSMuta7fbE2Thhhpx/9k=",
+      "source": "Supplied by the shop owner"
+    },
     "product-ash-1": {
       "src": "/images/products/product-ash-1.jpg",
       "alt": "Gold and white candle holder",
@@ -291,6 +299,22 @@
       "photographer": "Wafer WAN",
       "photoUrl": "https://unsplash.com/photos/a-cup-and-glass-on-a-rustic-wooden-table-4t0YSFhQO2c"
     },
+    "product-linea-1": {
+      "src": "/images/products/product-linea-1.jpg",
+      "alt": "Slim table lamp with a white shade on a bedside table",
+      "width": 600,
+      "height": 600,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgMF/8QAIxAAAgEDBAEFAAAAAAAAAAAAAQIDBAUhABESMQYUFSNRgf/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAEREjH/2gAMAwEAAhEDEQA/AMK1+PCS60UVbMnpKjl8iPt0Cds9HrVauhgt11rKWmfnDGw4EtywQD3o+0hoFDSLIQMKDsVP2CcfmmlpNFE7LOkgILFRgjU26o+jZjp//9k=",
+      "source": "Supplied by the shop owner"
+    },
+    "product-linenpair-1": {
+      "src": "/images/products/product-linenpair-1.jpg",
+      "alt": "Stack of linen cushions in oat, sage and white",
+      "width": 1000,
+      "height": 666,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwX/xAAeEAACAgICAwAAAAAAAAAAAAABAgMRAAQFIRIiMf/EABQBAQAAAAAAAAAAAAAAAAAAAAT/xAAXEQADAQAAAAAAAAAAAAAAAAABAhEA/9oADAMBAAIRAxEAPwBk34tQIZY/NT19rFfkNbZ9Yoyhq+2u8i7GxLEYQjkBgbFXeC8rmdDYuz2AMGFq3JLgNN//2Q==",
+      "source": "Supplied by the shop owner"
+    },
     "product-lune-1": {
       "src": "/images/products/product-lune-1.jpg",
       "alt": "White bed pillow on bed",
@@ -300,6 +324,14 @@
       "source": "Unsplash",
       "photographer": "Liza Pooor",
       "photoUrl": "https://unsplash.com/photos/white-bed-pillow-on-bed-51W-aLigid0"
+    },
+    "product-mara-1": {
+      "src": "/images/products/product-mara-1.jpg",
+      "alt": "Hand-glazed stoneware plates and bowls on a styled table",
+      "width": 1000,
+      "height": 1497,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACUQAAIBAwMEAgMAAAAAAAAAAAECAwAEEQUSIRMiMUFh8FGRof/EABUBAQEAAAAAAAAAAAAAAAAAAAIE/8QAGREAAgMBAAAAAAAAAAAAAAAAAAERITFB/9oADAMBAAIRAxEAPwB2h6Z0rMSywjuOY+wbvg5+8Ui7cSyzNMkaRQbiElXJb3xjwDxxVvVr5dOtFkYrufKpHngnFQTK187xkM6yuiLK0fTz7YY+APNT2imnpRmgF/ZJLdqhkhXexzwpx9/VZhMX1OCMuW6MRkJP5bgfyiii8kSfD//Z",
+      "source": "Supplied by the shop owner"
     },
     "product-marlow-1": {
       "src": "/images/products/product-marlow-1.jpg",
@@ -331,6 +363,14 @@
       "photographer": "Shigeru Sakuma",
       "photoUrl": "https://unsplash.com/photos/black-ceramic-bowl-on-white-table-N0PLBgnTPIw"
     },
+    "product-noor-1": {
+      "src": "/images/products/product-noor-1.jpg",
+      "alt": "Lit soy candle in a glass jar on white marble",
+      "width": 1000,
+      "height": 1500,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwb/xAAjEAACAQMDBAMAAAAAAAAAAAABAgMABBESEyEUIjFBQlGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/ANhDKdpNUQB5+dLz30dvGTJby6cHLjuA/KXt7svHGzlU3OUXOfWcZ91GO+jlaVI25Q4IPms0wt01v0y24jXaXwv1VcFrbWitsxiPUcsR7ooqL//Z",
+      "source": "Supplied by the shop owner"
+    },
     "product-oren-1": {
       "src": "/images/products/product-oren-1.jpg",
       "alt": "Modern bathroom with concrete sink and arched mirror",
@@ -340,6 +380,14 @@
       "source": "Unsplash",
       "photographer": "Peter Muniz",
       "photoUrl": "https://unsplash.com/photos/modern-bathroom-with-concrete-sink-and-arched-mirror-Vwx0KlHCUTU"
+    },
+    "product-oro-1": {
+      "src": "/images/products/product-oro-1.jpg",
+      "alt": "White looped ceramic object beside dried pampas grass",
+      "width": 1000,
+      "height": 1500,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBv/EAB4QAAICAgMBAQAAAAAAAAAAAAECABEDBBIhQTHR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAYEQEAAwEAAAAAAAAAAAAAAAAAAREhQf/aAAwDAQACEQMRAD8A6Pj3FSXM2w7q+vxBHTK3VytLKhiKJ8hgmGAHZ0lzBOWTl8BqwD+SoY3UMWNqTYB8iIqxOv/Z",
+      "source": "Supplied by the shop owner"
     },
     "product-pebble-1": {
       "src": "/images/products/product-pebble-1.jpg",
@@ -351,6 +399,22 @@
       "photographer": "Sowmya A",
       "photoUrl": "https://unsplash.com/photos/brown-and-gray-stones-on-water-qMkpDxXMu84"
     },
+    "product-petal-1": {
+      "src": "/images/products/product-petal-1.jpg",
+      "alt": "White gift box tied with a red satin ribbon",
+      "width": 1000,
+      "height": 1500,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIFBAb/xAAiEAACAgICAgIDAAAAAAAAAAABAgMRAAQSUQYhBWETMUH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABoRAAMAAwEAAAAAAAAAAAAAAAABEQMSISP/2gAMAwEAAhEDEQA/AOxnlEUbSMaVQST0BiwzCRVZTYYAg9g5P8k2ptT4x3igEqsCj21cQRV/eZvHtPfhQPtbf5I2UMij36I/t/quhhewqsfnu2WtvUh3EVJ15IrcuN0CfvHSNYkVEWlUBQOgMMMSdch//9k=",
+      "source": "Supplied by the shop owner"
+    },
+    "product-ribbed-1": {
+      "src": "/images/products/product-ribbed-1.jpg",
+      "alt": "Small ribbed vase holding a dried stem on cream linen",
+      "width": 1000,
+      "height": 1504,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIDBAX/xAAgEAABBAIBBQAAAAAAAAAAAAABAAIDERIhMSJRcoGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A1YOiHEc1SZm2V6SmRrWuLiE8RGOV2OQe9qaivccxcxpNkUd7UrzoeQ+oQiF//9k=",
+      "source": "Supplied by the shop owner"
+    },
     "product-sable-1": {
       "src": "/images/products/product-sable-1.jpg",
       "alt": "Green plant on white and blue floral ceramic pot",
@@ -360,6 +424,14 @@
       "source": "Unsplash",
       "photographer": "Noyo creatif",
       "photoUrl": "https://unsplash.com/photos/green-plant-on-white-and-blue-floral-ceramic-pot-45RNRuAZVMw"
+    },
+    "product-selene-1": {
+      "src": "/images/products/product-selene-1.jpg",
+      "alt": "Blush bouclé throw draped over an armchair",
+      "width": 1000,
+      "height": 666,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwUG/8QAHhAAAgICAwEBAAAAAAAAAAAAAQIDEQAEEiFBE5H/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDQbDySSUuxFEouw5q+8KDcZWCOQ3FgpkogNfoyhJBEzksgavD2PzBfVg5K3zAN+dYqx//Z",
+      "source": "Supplied by the shop owner"
     },
     "product-sora-1": {
       "src": "/images/products/product-sora-1.jpg",
@@ -420,6 +492,14 @@
       "source": "Unsplash",
       "photographer": "Veronika Martinelli",
       "photoUrl": "https://unsplash.com/photos/white-ceramic-vase-on-white-book-ePUuKfAUwtA"
+    },
+    "product-verre-1": {
+      "src": "/images/products/product-verre-1.jpg",
+      "alt": "Carafe, amber glasses and cups on a silver tray",
+      "width": 1000,
+      "height": 1334,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAlEAACAQMCBQUAAAAAAAAAAAABAgMABBESISIxQVFxBRMjYcH/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAgP/xAAYEQEBAAMAAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8Aoa6jt7dBM+j5ZAMgnselZNfQST+4JQUZBrXS2/3ypFzA/qSK0LxhUmYsGPMYHQeKlhdYZdE8ceQmVyRxbHFHvKVjNxzY57iy1LDKoDOcgrz280yS5uLu0eCYwlVVeIR4Y7d8/lFFaIf/2Q==",
+      "source": "Supplied by the shop owner"
     },
     "room-bedroom": {
       "src": "/images/categories/room-bedroom.jpg",

@@ -23,6 +23,7 @@ Stock photographs standing in for real inventory photography. The manifest (data
 | journal-the-art-of-a-warm-and-inviting-home | Meg Jenson | Unsplash | https://unsplash.com/photos/a-bed-with-pillows-nCtNbhzYVVE |
 | product-alba-1 | Monty Allen | Unsplash | https://unsplash.com/photos/black-and-brown-table-lamp-KqgkVv0UzqE |
 | product-arc-1 | DAVIDCOHEN | Unsplash | https://unsplash.com/photos/a-group-of-clocks-mounted-to-the-side-of-a-wall-nZL80Di-YAg |
+| product-arco-1 | n/a | Supplied by the shop owner |  |
 | product-ash-1 | Elena Kloppenburg | Unsplash | https://unsplash.com/photos/gold-and-white-candle-holder-C1dwlEQW-gc |
 | product-basket-1 | Gaby Baldiskaite | Unsplash | https://unsplash.com/photos/a-wicker-basket-with-a-pair-of-shoes-in-it-1qSnrIRUu5U |
 | product-brio-1 | Caroline Badran | Unsplash | https://unsplash.com/photos/a-lamp-rests-beside-books-and-dried-flowers-l6QhSMrHfSY |
@@ -33,19 +34,28 @@ Stock photographs standing in for real inventory photography. The manifest (data
 | product-form3-1 | Maria Lupan | Unsplash | https://unsplash.com/photos/several-pieces-of-white-marble-on-a-white-surface-iojtp3GgAE8 |
 | product-hearth-1 | Susan Wilkinson | Unsplash | https://unsplash.com/photos/green-ceramic-bowl-on-white-table-OXOz4wP7QhY |
 | product-kiln-1 | Wafer WAN | Unsplash | https://unsplash.com/photos/a-cup-and-glass-on-a-rustic-wooden-table-4t0YSFhQO2c |
+| product-linea-1 | n/a | Supplied by the shop owner |  |
+| product-linenpair-1 | n/a | Supplied by the shop owner |  |
 | product-lune-1 | Liza Pooor | Unsplash | https://unsplash.com/photos/white-bed-pillow-on-bed-51W-aLigid0 |
+| product-mara-1 | n/a | Supplied by the shop owner |  |
 | product-marlow-1 | Sergey Sokolov | Unsplash | https://unsplash.com/photos/a-stack-of-blankets-folded-on-top-of-each-other-4S96_YvLd64 |
 | product-mesa-1 | maryam moradi | Unsplash | https://unsplash.com/photos/a-hand-holding-a-tray-of-food-in-the-air-k-NakwHuBps |
 | product-nilo-1 | Shigeru Sakuma | Unsplash | https://unsplash.com/photos/black-ceramic-bowl-on-white-table-N0PLBgnTPIw |
+| product-noor-1 | n/a | Supplied by the shop owner |  |
 | product-oren-1 | Peter Muniz | Unsplash | https://unsplash.com/photos/modern-bathroom-with-concrete-sink-and-arched-mirror-Vwx0KlHCUTU |
+| product-oro-1 | n/a | Supplied by the shop owner |  |
 | product-pebble-1 | Sowmya A | Unsplash | https://unsplash.com/photos/brown-and-gray-stones-on-water-qMkpDxXMu84 |
+| product-petal-1 | n/a | Supplied by the shop owner |  |
+| product-ribbed-1 | n/a | Supplied by the shop owner |  |
 | product-sable-1 | Noyo creatif | Unsplash | https://unsplash.com/photos/green-plant-on-white-and-blue-floral-ceramic-pot-45RNRuAZVMw |
+| product-selene-1 | n/a | Supplied by the shop owner |  |
 | product-sora-1 | Tamara Harhai | Unsplash | https://unsplash.com/photos/a-couple-of-vases-sitting-on-top-of-a-table-tSkPbVkiCqY |
 | product-study-1 | Lea Gindorf | Unsplash | https://unsplash.com/photos/sunlight-illuminates-an-abstract-art-poster-on-a-white-wall-sMAcJPh7gpI |
 | product-terra-1 | Nathalie Klippert | Unsplash | https://unsplash.com/photos/brown-clay-pots-with-green-plants-9II6ibogNLk |
 | product-tessa-1 | Thom Milkovic | Unsplash | https://unsplash.com/photos/black-throw-pillow-on-white-couch-pZ1wkFNndHg |
 | product-ume-1 | Ryul Davidson | Unsplash | https://unsplash.com/photos/white-ceramic-mug-on-white-table-tJBCXiaRS8g |
 | product-vela-1 | Veronika Martinelli | Unsplash | https://unsplash.com/photos/white-ceramic-vase-on-white-book-ePUuKfAUwtA |
+| product-verre-1 | n/a | Supplied by the shop owner |  |
 | room-bedroom | Lotus Design N Print | Unsplash | https://unsplash.com/photos/white-bed-pillow-on-bed-EoTUCbv9Jrs |
 | room-decorative-objects | mk. s | Unsplash | https://unsplash.com/photos/a-wooden-shelf-filled-with-vases-and-other-items-mFH9FNydifw |
 | room-dining-kitchen | Clay Banks | Unsplash | https://unsplash.com/photos/a-wooden-table-topped-with-white-plates-and-a-vase-filled-with-flowers-5y71Otj5xek |
