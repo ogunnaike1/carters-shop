@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { rooms, collections, journal, homeIds } from "@/data/seed/content";
 import { getProductsByIds, getProductById } from "@/lib/data/products";
@@ -74,7 +75,7 @@ export function BestSellers() {
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         <Reveal className="relative flex min-h-[560px] flex-col justify-end overflow-hidden bg-sand p-6 sm:p-10 lg:col-span-5 lg:min-h-[760px]">
           <div className="absolute inset-x-0 top-0 h-[64%]">
-            {feature.images[0] ? null : <ProductArt art={feature.art} />}
+            {feature.images[0] ? <Image src={feature.images[0].src} alt={feature.images[0].alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" /> : <ProductArt art={feature.art} />}
           </div>
           <span className="meta absolute left-5 top-5 bg-pearl px-[9px] py-[5px] text-[11px]">No. 1 best seller</span>
           <p className="meta relative mb-2 text-xs text-muted">{feature.type}</p>

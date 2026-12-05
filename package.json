@@ -6,7 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "images:search": "tsx scripts/fetch-images.mts search",
+    "images:pick": "tsx scripts/fetch-images.mts pick",
+    "images:add": "tsx scripts/add-image.mts",
+    "images:verify": "tsx scripts/verify-images.mts",
+    "prebuild": "tsx scripts/verify-images.mts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",

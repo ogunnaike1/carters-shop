@@ -1,3 +1,5 @@
+import { articles } from "./journal";
+
 export const slides = [
   { id: "s1", h: "Make Room for Beautiful Living.", d: "Thoughtfully selected pieces that make every space feel more like home.", cta: "Explore the Collection", href: "/collections", wall: "#66151C", floor: "#3D0C11", label: "living room, oak and linen, morning light" },
   { id: "s2", h: "The Art of Living Beautifully.", d: "Discover details that bring warmth, character, and personality into your home.", cta: "Shop Home Accessories", href: "/shop", wall: "#8A5A48", floor: "#5E3A2E", label: "console styled with ceramics, soft shadows" },
@@ -21,12 +23,8 @@ export const collections = [
   { slug: "everyday-elegance", name: "Everyday Elegance", span: "lg:col-span-7", h: "lg:h-[620px]", tone: "#66151C", photo: "tableware and trays, daily rituals", desc: "Tableware and trays that elevate the daily ritual.", count: 36 },
 ] as const;
 
-// SAMPLE journal teasers: replace when /journal is written (Phase 5).
-export const journal = [
-  { slug: "style-your-living-room-with-decorative-objects", title: "How to Style Your Living Room with Decorative Objects", meta: "Styling · 6 min read", tone: "#6E5A50", photo: "living room vignette, objects on oak sideboard" },
-  { slug: "the-art-of-a-warm-and-inviting-home", title: "The Art of Creating a Warm and Inviting Home", meta: "Living · 5 min read", tone: "#8A5A48", photo: "bedroom, linen and wool" },
-  { slug: "small-details-that-make-a-big-difference", title: "Small Details That Make a Big Difference", meta: "Details · 4 min read", tone: "#7B4F3F", photo: "close-up, ceramic vase and stone tray" },
-] as const;
+// Home teasers: the first three journal articles (see data/seed/journal.ts).
+export const journal = articles.slice(0, 3).map((a) => ({ slug: a.slug, title: a.title, meta: `${a.category} · ${a.readMins} min read`, tone: a.tone, photo: a.photo }));
 
 export const homeIds = {
   arrivals: ["sora", "nilo", "tessa", "oren"],
