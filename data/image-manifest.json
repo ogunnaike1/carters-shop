@@ -171,6 +171,26 @@
       "photographer": "Meg Jenson",
       "photoUrl": "https://unsplash.com/photos/a-bed-with-pillows-nCtNbhzYVVE"
     },
+    "product-alba-1": {
+      "src": "/images/products/product-alba-1.jpg",
+      "alt": "Black and brown table lamp",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBQb/xAAjEAACAQMDBAMAAAAAAAAAAAABAgQAAxEFBiESEzFBFSJx/8QAFgEBAQEAAAAAAAAAAAAAAAAABAMF/8QAGhEAAwADAQAAAAAAAAAAAAAAABESAiEiQv/aAAwDAQACEQMRAD8AhoEom2c4VRx9vdI3BeNsgDDK3sVZWdGhwNOxJkBr7Ke2qnpJbH7ziidosPUIXVCkKrLgMpPUQ2PBOeKz5yqnodWCS2ZfcMn5CPEvJ3CVUjDDnnmmbckmFGvZLA3WHBHjFFFI8Igumf/Z",
+      "source": "Unsplash",
+      "photographer": "Monty Allen",
+      "photoUrl": "https://unsplash.com/photos/black-and-brown-table-lamp-KqgkVv0UzqE"
+    },
+    "product-arc-1": {
+      "src": "/images/products/product-arc-1.jpg",
+      "alt": "A group of clocks mounted to the side of a wall",
+      "width": 1600,
+      "height": 2133,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAb/xAAjEAACAQMEAgMBAAAAAAAAAAABAgMABBEFEiExQWEGIjJC/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAEH/2gAMAwEAAhEDEQA/ANFrNs5vredJcbSMDnIwckr4565p1jb2hu3niDrJzlW/nNT1SF2mSVULgKQVX9D2KVpcbC5Zm+m1MBGI3HJzkjxWasU9UiZvk1sA5BOJAccqF7UejS9DuIrzUru8WFo5N+wjfkHrnr0KKKD/2Q==",
+      "source": "Unsplash",
+      "photographer": "DAVIDCOHEN",
+      "photoUrl": "https://unsplash.com/photos/a-group-of-clocks-mounted-to-the-side-of-a-wall-nZL80Di-YAg"
+    },
     "product-ash-1": {
       "src": "/images/products/product-ash-1.jpg",
       "alt": "Gold and white candle holder",
@@ -180,6 +200,16 @@
       "source": "Unsplash",
       "photographer": "Elena Kloppenburg",
       "photoUrl": "https://unsplash.com/photos/gold-and-white-candle-holder-C1dwlEQW-gc"
+    },
+    "product-basket-1": {
+      "src": "/images/products/product-basket-1.jpg",
+      "alt": "A wicker basket with a pair of shoes in it",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAkEAABBAEDAwUAAAAAAAAAAAABAAIDERIFITEEUaETMkFhgf/EABYBAQEBAAAAAAAAAAAAAAAAAAIDBP/EABgRAAMBAQAAAAAAAAAAAAAAAAABESEx/9oADAMBAAIRAxEAPwBPT6nJJkBJe3P2qTqIZQdRPhckROjhBbu0mgK832S5MvTDnED9tZJpWOU2SXGKg92N2W/IUzpT7QOe+6EJpBr4f//Z",
+      "source": "Unsplash",
+      "photographer": "Gaby Baldiskaite",
+      "photoUrl": "https://unsplash.com/photos/a-wicker-basket-with-a-pair-of-shoes-in-it-1qSnrIRUu5U"
     },
     "product-brio-1": {
       "src": "/images/products/product-brio-1.jpg",
@@ -201,6 +231,16 @@
       "photographer": "Kevin Shek",
       "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-chair-with-a-white-background-NWHf40nJ1J4"
     },
+    "product-dune-1": {
+      "src": "/images/products/product-dune-1.jpg",
+      "alt": "A red wool rug with a repeating black and white geometric pattern",
+      "width": 1600,
+      "height": 2316,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAXABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBv/EACAQAAICAgEFAQAAAAAAAAAAAAERAAIhMXEDEiJBUcH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAwX/xAAbEQACAQUAAAAAAAAAAAAAAAAAEQEiQVHR8P/aAAwDAQACEQMRAD8AzzCdggBr9kkl5BueFHXuAWyvUjWOma87kTUns6FViviUPpzmBINXZgQhFwqGf//Z",
+      "source": "Unsplash",
+      "photographer": "Behnam Norouzi",
+      "photoUrl": "https://unsplash.com/photos/red-rug-with-geometric-pattern-k03YLAgwKXA"
+    },
     "product-dusk-1": {
       "src": "/images/products/product-dusk-1.jpg",
       "alt": "White and gray abstract painting",
@@ -221,6 +261,36 @@
       "photographer": "Corina Rainer",
       "photoUrl": "https://unsplash.com/photos/green-glass-bottle-on-white-textile-fUcpBApHI60"
     },
+    "product-form3-1": {
+      "src": "/images/products/product-form3-1.jpg",
+      "alt": "Several pieces of white marble on a white surface",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAYCBP/EACMQAAICAgIBBAMAAAAAAAAAAAECAxEABAUSIQYTFDEyQbH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AISOJ5pFjiRndjQVRZOJYnhkaOVGR1NMrCiDld6a4rVj5H5Eew0rRLYUrVE+L/ua5ngF3+Tmnil6s6hioFg0KNYFBqai68skkJUdx+HUAX+j4zt1dZFhjMiR+8AexQULP3WMZR//2Q==",
+      "source": "Unsplash",
+      "photographer": "Maria Lupan",
+      "photoUrl": "https://unsplash.com/photos/several-pieces-of-white-marble-on-a-white-surface-iojtp3GgAE8"
+    },
+    "product-hearth-1": {
+      "src": "/images/products/product-hearth-1.jpg",
+      "alt": "Green ceramic bowl on white table",
+      "width": 1600,
+      "height": 2134,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EAB0QAAICAgMBAAAAAAAAAAAAAAECAAMRURITMmH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/ANezxLsNyayy0seLoBoqcxRuZXAZlOfkCh60b0oMT0VA5CAHcIQr/9k=",
+      "source": "Unsplash",
+      "photographer": "Susan Wilkinson",
+      "photoUrl": "https://unsplash.com/photos/green-ceramic-bowl-on-white-table-OXOz4wP7QhY"
+    },
+    "product-kiln-1": {
+      "src": "/images/products/product-kiln-1.jpg",
+      "alt": "A cup and glass on a rustic wooden table",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQGAQP/xAAkEAACAQMCBgMAAAAAAAAAAAABAgMABBEFIRITMTJRYUGRof/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERAjH/2gAMAwEAAhEDEQA/AM0kQicc6J0C5JIOVPqqTTDMZnaMoEJ7SOgqX0iS3DyjUW4LUplcpxEkjBGwp6w1YaYEC8c9u3nvUev3ait0TxOCtpPCLNYjtjofkHzXKwVbybkxgoE3dydsZxt9dKKKikVp/9k=",
+      "source": "Unsplash",
+      "photographer": "Wafer WAN",
+      "photoUrl": "https://unsplash.com/photos/a-cup-and-glass-on-a-rustic-wooden-table-4t0YSFhQO2c"
+    },
     "product-lune-1": {
       "src": "/images/products/product-lune-1.jpg",
       "alt": "White bed pillow on bed",
@@ -230,6 +300,46 @@
       "source": "Unsplash",
       "photographer": "Liza Pooor",
       "photoUrl": "https://unsplash.com/photos/white-bed-pillow-on-bed-51W-aLigid0"
+    },
+    "product-marlow-1": {
+      "src": "/images/products/product-marlow-1.jpg",
+      "alt": "A stack of blankets folded on top of each other",
+      "width": 1600,
+      "height": 2000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACQQAAEEAQMDBQAAAAAAAAAAAAEAAgMRIQQFEhMUIjFBUXGi/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREC/9oADAMBAAIRAxEAPwBke6aeeHrxmMMBpzScgpcG5daavEMzYHqKWFBBC0zBrJm20Xy+1SwRxSOPGUZyaNKNq05Rs1MtvPL49k3vdRjz/IQhLIOv/9k=",
+      "source": "Unsplash",
+      "photographer": "Sergey Sokolov",
+      "photoUrl": "https://unsplash.com/photos/a-stack-of-blankets-folded-on-top-of-each-other-4S96_YvLd64"
+    },
+    "product-mesa-1": {
+      "src": "/images/products/product-mesa-1.jpg",
+      "alt": "A hand holding a tray of food in the air",
+      "width": 1600,
+      "height": 2730,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAbABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAQQCA//EACQQAAIBAwQBBQEAAAAAAAAAAAECAwARIQQFEmETFBVBU2Jx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABkRAAMAAwAAAAAAAAAAAAAAAAABAhEiQv/aAAwDAQACEQMRAD8Aq9ok+9qDtU1sTk/0Crtw1fp4gsZHmkwnXdcNs0wR3nyOQsf12e6HKFUzO76cSRiVQ7SYQKvzm9U6EFNInIcS12Ive1zQCWZQc0Kx8YzRnYeT/9k=",
+      "source": "Unsplash",
+      "photographer": "maryam moradi",
+      "photoUrl": "https://unsplash.com/photos/a-hand-holding-a-tray-of-food-in-the-air-k-NakwHuBps"
+    },
+    "product-nilo-1": {
+      "src": "/images/products/product-nilo-1.jpg",
+      "alt": "Black ceramic bowl on white table",
+      "width": 1600,
+      "height": 2263,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIBBQb/xAAhEAABBAICAgMAAAAAAAAAAAABAgMEEQAFEiETcSJRYf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AMxGc4DGkvlaKvGRGpNq6H2esFxrTaex+d5KS62+telwQ1FabWrlZKjRHrJ1GtciQPFJabQvkT8TZPvDDDSj/9k=",
+      "source": "Unsplash",
+      "photographer": "Shigeru Sakuma",
+      "photoUrl": "https://unsplash.com/photos/black-ceramic-bowl-on-white-table-N0PLBgnTPIw"
+    },
+    "product-oren-1": {
+      "src": "/images/products/product-oren-1.jpg",
+      "alt": "Modern bathroom with concrete sink and arched mirror",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgMA/8QAIRAAAgEEAgIDAAAAAAAAAAAAAQIDAAQRIRIxE0FRcYH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwCUEYCF5CWbdUvIAtusqqVGgQxG8/FSjWO3t3ADr7PIk9/dK7u0mi8ak8gRkY63UlKIvEuUxLkr74HB/RTaO2mRlDhgwxxOjWrUGv/Z",
+      "source": "Unsplash",
+      "photographer": "Peter Muniz",
+      "photoUrl": "https://unsplash.com/photos/modern-bathroom-with-concrete-sink-and-arched-mirror-Vwx0KlHCUTU"
     },
     "product-pebble-1": {
       "src": "/images/products/product-pebble-1.jpg",
@@ -251,6 +361,46 @@
       "photographer": "Noyo creatif",
       "photoUrl": "https://unsplash.com/photos/green-plant-on-white-and-blue-floral-ceramic-pot-45RNRuAZVMw"
     },
+    "product-sora-1": {
+      "src": "/images/products/product-sora-1.jpg",
+      "alt": "A couple of vases sitting on top of a table",
+      "width": 1600,
+      "height": 2399,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGBP/EACMQAAEEAgEDBQAAAAAAAAAAAAEAAgMEESESBRMxFDJRcaH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQME/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AGHQpOdbtn3RnX0Uy44Lj8qfqOko2A44A8HJ1hOYb9e01zo36acEnxlZ4qnPVxyt4zRNcCCCWnidrd0402V5IoQ8jby153+IQkH/2Q==",
+      "source": "Unsplash",
+      "photographer": "Tamara Harhai",
+      "photoUrl": "https://unsplash.com/photos/a-couple-of-vases-sitting-on-top-of-a-table-tSkPbVkiCqY"
+    },
+    "product-study-1": {
+      "src": "/images/products/product-study-1.jpg",
+      "alt": "Sunlight illuminates an abstract art poster on a white wall",
+      "width": 1600,
+      "height": 2133,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUDBAb/xAAkEAABBAEDAwUAAAAAAAAAAAABAAIDBAUGETESE7EhJCVyc//EABUBAQEAAAAAAAAAAAAAAAAAAAAD/8QAGBEBAQEBAQAAAAAAAAAAAAAAAQASMTL/2gAMAwEAAhEDEQA/AM5DTEtmKMnpD3bEhXcniIqdRkzJHPLnlvqNuFPiomy5GuHcdYTfVdZkFGAM47h8KKuqwGZVhj8lX+4TrWJ9nX/Q+EIR9Q5f/9k=",
+      "source": "Unsplash",
+      "photographer": "Lea Gindorf",
+      "photoUrl": "https://unsplash.com/photos/sunlight-illuminates-an-abstract-art-poster-on-a-white-wall-sMAcJPh7gpI"
+    },
+    "product-terra-1": {
+      "src": "/images/products/product-terra-1.jpg",
+      "alt": "Brown clay pots with green plants",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAAFBv/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUSEyFRIjFBcbH/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABEQIDIf/aAAwDAQACEQMRAD8AHcXZa140tSpijHIoh6OMdk0LmdWEhj2ROcoPAp+vGWRG4kkk9Jzt8Ue8lSTTLeKEs5VAWATv2+aHGx9cZUdHrFlHbWIjhQgrkDvvH3WDaWs0kbRoimQtkZbG0foqqqJ7B03Kf//Z",
+      "source": "Unsplash",
+      "photographer": "Nathalie Klippert",
+      "photoUrl": "https://unsplash.com/photos/brown-clay-pots-with-green-plants-9II6ibogNLk"
+    },
+    "product-tessa-1": {
+      "src": "/images/products/product-tessa-1.jpg",
+      "alt": "Black throw pillow on white couch",
+      "width": 1600,
+      "height": 2397,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMHAgb/xAAeEAACAgICAwAAAAAAAAAAAAABAgADBBEFIRIjMf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDoUAim7aMUE9ATLLpoE6xOQzsnLqqbMv8AF3VT7D83KFlWCqpWJ13qEIH/2Q==",
+      "source": "Unsplash",
+      "photographer": "Thom Milkovic",
+      "photoUrl": "https://unsplash.com/photos/black-throw-pillow-on-white-couch-pZ1wkFNndHg"
+    },
     "product-ume-1": {
       "src": "/images/products/product-ume-1.jpg",
       "alt": "White ceramic mug on white table",
@@ -260,6 +410,16 @@
       "source": "Unsplash",
       "photographer": "Ryul Davidson",
       "photoUrl": "https://unsplash.com/photos/white-ceramic-mug-on-white-table-tJBCXiaRS8g"
+    },
+    "product-vela-1": {
+      "src": "/images/products/product-vela-1.jpg",
+      "alt": "White ceramic vase on white book",
+      "width": 1600,
+      "height": 2133,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAG/8QAIxAAAgEDBAEFAAAAAAAAAAAAAQIDAAURBBIhQVETIjEycf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABADFB/9oADAMBAAIRAxEAPwBF4mFwgUBSPc2c8L1SUcRjYBSPTC4xjnPmhl10T3EZJQlRtDd/hpI3BUQ7lO7GQB2fFESSNldOz6y3Axu0Ak+wU54z8UjFuWNQWLEDknuqqh2Zl//Z",
+      "source": "Unsplash",
+      "photographer": "Veronika Martinelli",
+      "photoUrl": "https://unsplash.com/photos/white-ceramic-vase-on-white-book-ePUuKfAUwtA"
     },
     "room-bedroom": {
       "src": "/images/categories/room-bedroom.jpg",
