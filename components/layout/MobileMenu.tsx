@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, Plus, Search, User, Heart } from "lucide-react";
 import { useUI } from "@/store/ui";
+import { Logo } from "@/components/ui/Logo";
 import { collections as cols } from "@/data/seed/content";
 
 const rooms = ["Living Room", "Bedroom", "Dining & Kitchen", "Lighting", "Wall & Art"];
@@ -46,7 +47,7 @@ export function MobileMenu() {
         <motion.div ref={ref} role="dialog" aria-modal="true" aria-label="Menu" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.35, ease }}
           className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-pearl text-bucktrout lg:hidden" data-lenis-prevent>
           <div className="flex h-[68px] shrink-0 items-center justify-between px-5">
-            <span className="font-display text-[23px] font-medium tracking-[0.14em]">CARTER&apos;S SHOP</span>
+            <span className="text-[19px]"><Logo /></span>
             <button aria-label="Close menu" onClick={closeMenu} className="-mr-2.5 flex h-11 w-11 items-center justify-center"><X strokeWidth={1.35} className="h-6 w-6" /></button>
           </div>
           <div className="flex flex-1 flex-col px-5 pb-10 pt-4">

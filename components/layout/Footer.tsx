@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import { FooterColumns } from "./FooterColumns";
+import { Logo } from "@/components/ui/Logo";
 import { NewsletterForm } from "@/components/ui/NewsletterForm";
 
 const columns = [
@@ -14,7 +15,7 @@ export function Footer() {
     <footer className="on-dark bg-bucktrout px-5 pb-8 pt-14 text-pearl md:px-10 md:pb-10 md:pt-24 lg:px-16">
       <div className="mx-auto grid max-w-[1312px] grid-cols-12 gap-x-6 gap-y-10 md:gap-y-14">
         <div className="col-span-12 lg:col-span-4">
-          <p className="mb-4 font-display text-[28px] font-medium tracking-[0.14em] md:mb-5 md:text-[32px]">{site.wordmark}</p>
+          <p className="mb-4 text-[26px] md:mb-5 md:text-[30px]"><Logo markClass="h-[1.45em] w-[1.45em]" /></p>
           <p className="mb-7 max-w-[340px] text-sm leading-[1.7] text-pearl/75 md:text-[15px]">A curated collection of home accessories, chosen for warmth, character and quiet good taste.</p>
           <ul className="hidden gap-6 text-sm lg:flex">{site.social.map((s) => <li key={s.label}><a href={s.href} target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-65">{s.label}</a></li>)}</ul>
         </div>

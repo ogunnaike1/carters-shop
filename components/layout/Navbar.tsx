@@ -10,6 +10,7 @@ import { useCart, cartTotals } from "@/store/cart";
 import { useWishlist } from "@/store/wishlist";
 import { useUI } from "@/store/ui";
 import { useHydrated } from "@/store/useHydrated";
+import { Logo } from "@/components/ui/Logo";
 import { MegaMenu } from "./MegaMenu";
 
 const icon = { strokeWidth: 1.35, className: "h-[22px] w-[22px]" } as const;
@@ -55,7 +56,7 @@ export function Navbar() {
             <div className="flex items-center lg:hidden">
               <button aria-label="Open menu" onClick={openMenu} className="-ml-2.5 flex h-11 w-11 items-center justify-center"><Menu {...icon} /></button>
             </div>
-            <Link href="/" aria-label={`${site.name} home`} className="font-display text-[23px] font-medium tracking-[0.14em] lg:col-start-1 lg:row-start-1 lg:text-[30px]">{site.wordmark}</Link>
+            <Link href="/" aria-label={`${site.name} home`} className="justify-self-center text-[19px] lg:col-start-1 lg:row-start-1 lg:justify-self-start lg:text-[26px]"><Logo /></Link>
             <ul className="hidden gap-11 text-[15px] lg:flex">
               {mainNav.map((n) => (
                 <li key={n.href}>
