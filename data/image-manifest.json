@@ -1,4 +1,345 @@
 {
   "_readme": "Single source of truth for photography. A slot with no entry renders the design's tonal placeholder. Add only files that exist in public/images and were checked by scripts/verify-images.ts. Never add an unverified URL.",
-  "images": {}
+  "images": {
+    "about-craft": {
+      "src": "/images/about/about-craft.jpg",
+      "alt": "Person in white shirt and blue denim jeans",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgME/8QAIBAAAgICAgIDAAAAAAAAAAAAAQIDBAUhABExUQYSI//EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAEH/2gAMAwEAAhEDEQA/AD9WGTMXrL2FYROD9nAJAb3zbHXOLy9R1rsmPdvydvLn23EGFhiihyKJGoVbTqB1oDWuT+W7w0anx2DrXXCqj//Z",
+      "source": "Unsplash",
+      "photographer": "Courtney Cook",
+      "photoUrl": "https://unsplash.com/photos/person-in-white-shirt-and-blue-denim-jeans-QRVSQH7OeX4"
+    },
+    "about-hero": {
+      "src": "/images/about/about-hero.jpg",
+      "alt": "A shelf filled with lots of vases on top of a wooden shelf",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAX/xAAhEAACAgEEAgMAAAAAAAAAAAABAgMRBAAFEiExYRMigf/EABQBAQAAAAAAAAAAAAAAAAAAAAT/xAAaEQEAAgMBAAAAAAAAAAAAAAABAAIDERIi/9oADAMBAAIRAxEAPwA2PPDn4jTSJE6F1+hFtGvd9/l6bhQ/M7xwzTNEFoJzJo32PVanbbjxcFhCARyEF1HgkHVvcxwykxktIWTkVU1Z9150cy+jmIabEtP/2Q==",
+      "source": "Unsplash",
+      "photographer": "Eric Prouzet",
+      "photoUrl": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-vases-on-top-of-a-wooden-shelf-S2fstRWlL_0"
+    },
+    "banner": {
+      "src": "/images/collections/banner.jpg",
+      "alt": "Shelves filled with various ceramic vases and pots",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQG/8QAHhAAAQQCAwEAAAAAAAAAAAAAAQIDBBEAITFBUWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAREv/aAAwDAQACEQMRAD8Ax8SK24HA5ZUNJA7Pn3CkNtpTSUkKHN5XC2L7vCkgJVQA58wRdmw5v//Z",
+      "source": "Unsplash",
+      "photographer": "Elist Nguyen",
+      "photoUrl": "https://unsplash.com/photos/shelves-filled-with-various-ceramic-vases-and-pots-oQdfsQr53KE"
+    },
+    "collection-everyday-elegance": {
+      "src": "/images/collections/collection-everyday-elegance.jpg",
+      "alt": "Assorted-color cup lot",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUG/8QAIhAAAgEEAQQDAAAAAAAAAAAAAQIDAAQFERITITEyQVFx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAAMBAAAAAAAAAAAAAAAAAAABERL/2gAMAwEAAhEDEQA/ANVfX0dkFMiSPy+I12QPv8othlYb9ANdORi3FCd7CnzSMhBFIgZ41Y61sipePsraHIK8USowB9e1HT1BRQ//2Q==",
+      "source": "Unsplash",
+      "photographer": "NordWood Themes",
+      "photoUrl": "https://unsplash.com/photos/assorted-color-cup-lot-SM3hDC6phTM"
+    },
+    "collection-objects-of-interest": {
+      "src": "/images/collections/collection-objects-of-interest.jpg",
+      "alt": "A ceramic statue sits thoughtfully near boxes",
+      "width": 1600,
+      "height": 2342,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIFBAb/xAAjEAACAQMEAgMBAAAAAAAAAAABAgMABBEFEiGBUXEUIkFC/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAhEB/9oADAMBAAIRAxEAPwDHJpuqXE6l7EyuVGHdMY6zSzaLfQoW+MPG3cBnquqTVAdKe7IJMXB/C/VRLOYXN9OZjKI5cuCf5I4wM+6jq2Fe6tlsWkVpJXP1dGG3aPIPNTba9CXkMoBeOI4EeeMd+6KKMlXX/9k=",
+      "source": "Unsplash",
+      "photographer": "Caroline Badran",
+      "photoUrl": "https://unsplash.com/photos/a-ceramic-statue-sits-thoughtfully-near-boxes-q_a3XQ3kvuM"
+    },
+    "collection-quiet-living": {
+      "src": "/images/collections/collection-quiet-living.jpg",
+      "alt": "Modern living room with sectional sofa and speaker",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAHxAAAgICAgMBAAAAAAAAAAAAAQIDEQAEBUEVIVEz/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwDR4d9mHXm8xswmQMCpVhQWu6H3Hbe02nSJJVctZtTYFYOx+sa9FTY++8i5DWhSNZUQLIW9kGusBZAv/9k=",
+      "source": "Unsplash",
+      "photographer": "Caroline Badran",
+      "photoUrl": "https://unsplash.com/photos/modern-living-room-with-sectional-sofa-and-speaker-A2d7oJb8f9U"
+    },
+    "collection-soft-living": {
+      "src": "/images/collections/collection-soft-living.jpg",
+      "alt": "A stack of blankets folded on top of each other",
+      "width": 1600,
+      "height": 2000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACQQAAEEAQMDBQAAAAAAAAAAAAEAAgMRIQQFEhMUIjFBUXGi/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREC/9oADAMBAAIRAxEAPwBke6aeeHrxmMMBpzScgpcG5daavEMzYHqKWFBBC0zBrJm20Xy+1SwRxSOPGUZyaNKNq05Rs1MtvPL49k3vdRjz/IQhLIOv/9k=",
+      "source": "Unsplash",
+      "photographer": "Sergey Sokolov",
+      "photoUrl": "https://unsplash.com/photos/a-stack-of-blankets-folded-on-top-of-each-other-4S96_YvLd64"
+    },
+    "hero-1": {
+      "src": "/images/hero/hero-1.jpg",
+      "alt": "Modern living room with tan leather chairs and fireplace",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAIRAAAgEEAQUBAAAAAAAAAAAAAQIDAAQRMSEFEhNhsdH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDXiuDLCGlZFBJAbWTRHcpCJZU7ScnBOcftTcKH6BYg68a642vqjS28UNkwjXAYc5JP2idEUP/Z",
+      "source": "Unsplash",
+      "photographer": "Clay Banks",
+      "photoUrl": "https://unsplash.com/photos/modern-living-room-with-tan-leather-chairs-and-fireplace-CCQi3pV95k0"
+    },
+    "hero-2": {
+      "src": "/images/hero/hero-2.jpg",
+      "alt": "White and gray ceramic vase on brown wooden shelf",
+      "width": 1600,
+      "height": 1200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwAB/8QAIxAAAgIBAwMFAAAAAAAAAAAAAQIDERIABAUhI6FBYZHB0f/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAABAP/aAAwDAQACEQMRAD8AoeS2c8Ey4OSooDGqJNdfnwdZFKq7wNNSDIJEVtsxYH150G4cDlZNuI0EbhEcAVl27s+/5pSiScjBDjiEYKGBN0OvroLIL//Z",
+      "source": "Unsplash",
+      "photographer": "Andre Davis",
+      "photoUrl": "https://unsplash.com/photos/white-and-gray-ceramic-vase-on-brown-wooden-shelf-LPu9x914Z3k"
+    },
+    "hero-3": {
+      "src": "/images/hero/hero-3.jpg",
+      "alt": "A close-up of a lamp with a warm glow",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABv/EACIQAAEDAwMFAAAAAAAAAAAAAAECAwQABRESEzIhMVFhgf/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGBEBAAMBAAAAAAAAAAAAAAAAAQACAxH/2gAMAwEAAhEDEQA/AClgkMxZ26+VpTpIBQnJHzIpJHcjOJWG5UpQBJB2O+evmh0bmKZWHg76xig0pVesoy0sHCf/2Q==",
+      "source": "Unsplash",
+      "photographer": "Izzudin Habib",
+      "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-lamp-with-a-warm-glow--YKkirBYpss"
+    },
+    "hero-4": {
+      "src": "/images/hero/hero-4.jpg",
+      "alt": "A cozy bedroom with a made bed and bedside table",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwQFBv/EACAQAAICAQMFAAAAAAAAAAAAAAEDAhEABQYSBBMhMUH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAEQAh/9oADAMBAAIRAxEAPwAOp6knT5LWY8iYWBWMzM2KNFJqN0YHxmdLJN3GnuHnxNCxdZU3S1iuhSxTJQmGe4kj5gGTl//Z",
+      "source": "Unsplash",
+      "photographer": "Annie Spratt",
+      "photoUrl": "https://unsplash.com/photos/a-cozy-bedroom-with-a-made-bed-and-bedside-table-nVDaaKMtiMo"
+    },
+    "journal-choosing-the-right-lamp": {
+      "src": "/images/journal/journal-choosing-the-right-lamp.jpg",
+      "alt": "Brown table lamp turned on near brown curtain",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQMG/8QAHBAAAgIDAQEAAAAAAAAAAAAAAQIAAwQRISJR/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABkRAAIDAQAAAAAAAAAAAAAAAAACAQMSEf/aAAwDAQACEQMRAD8AwlYJYAR/DsSrCFD4tL2Wb1YzehAEJB58llsfa+jwwLE3HJGRsn//2Q==",
+      "source": "Unsplash",
+      "photographer": "engin akyurt",
+      "photoUrl": "https://unsplash.com/photos/brown-table-lamp-turned-on-near-brown-curtain-in6ssAIw-Uo"
+    },
+    "journal-layering-textiles-without-overdoing-it": {
+      "src": "/images/journal/journal-layering-textiles-without-overdoing-it.jpg",
+      "alt": "A couch with a blanket on top of it",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQMFBv/EAB8QAAIBBAIDAAAAAAAAAAAAAAEDAgAEESEScQVCUf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AKFhcImVNbgGGs8sGXf2goIU98kv5Sn6hg0OqztnORls52Bun+VAQxTFAQmJjcRiiaa//9k=",
+      "source": "Unsplash",
+      "photographer": "Bearaby",
+      "photoUrl": "https://unsplash.com/photos/a-couch-with-a-blanket-on-top-of-it-VSRjzIj0148"
+    },
+    "journal-setting-a-table-that-feels-like-an-occasion": {
+      "src": "/images/journal/journal-setting-a-table-that-feels-like-an-occasion.jpg",
+      "alt": "A long dining table set with white plates, candles, and glass bottles",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAJBAAAgICAQEJAAAAAAAAAAAAAQIDBAARIQUSEzEyQVFxkdH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAR/9oADAMBAAIRAxEAPwDPanULA1072Nd7RBvs7PH7hupxpSqaj0jueEX1+ffLRWJazsIJGjB8Qp4wF6SSexG00juST5mJH1gMZul//9k=",
+      "source": "Unsplash",
+      "photographer": "Nadia Valko",
+      "photoUrl": "https://unsplash.com/photos/dining-table-set-with-candles-0hAdietsUrE"
+    },
+    "journal-small-details-that-make-a-big-difference": {
+      "src": "/images/journal/journal-small-details-that-make-a-big-difference.jpg",
+      "alt": "A white vase sitting on top of a table",
+      "width": 1600,
+      "height": 1068,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABgT/xAAfEAABAwQDAQAAAAAAAAAAAAABAgMhAAQREgUTUTH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEBAQEBAAAAAAAAAAAAAAAAAgAhMf/aAAwDAQACEQMRAD8Ak4ZDr3Wty61S2ZQ3GT4fRSNbQdt84+0H4Ra+9KdjggRT18aMapgARQZ2R5f/2Q==",
+      "source": "Unsplash",
+      "photographer": "Jonathan Cosens Photography",
+      "photoUrl": "https://unsplash.com/photos/a-white-vase-sitting-on-top-of-a-table-oXY0KFVmPPU"
+    },
+    "journal-style-your-living-room-with-decorative-objects": {
+      "src": "/images/journal/journal-style-your-living-room-with-decorative-objects.jpg",
+      "alt": "Green plant on white wooden shelf",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQP/xAAgEAACAgICAgMAAAAAAAAAAAABAgMRABIEIQUjQVGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwT/xAAWEQEBAQAAAAAAAAAAAAAAAAAAESH/2gAMAwEAAhEDEQA/AJcjy3HjneMMWZT2AMRSKP1zvIIpDQCv1d/f7gfFhjM25Qb9nb5vY4zDGr6hwWu7snJrp4//2Q==",
+      "source": "Unsplash",
+      "photographer": "Toa Heftiba",
+      "photoUrl": "https://unsplash.com/photos/green-plant-on-white-wooden-shelf-cSpfzCB2jFk"
+    },
+    "journal-the-art-of-a-warm-and-inviting-home": {
+      "src": "/images/journal/journal-the-art-of-a-warm-and-inviting-home.jpg",
+      "alt": "A bed with pillows",
+      "width": 1600,
+      "height": 1200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAHhAAAgICAgMAAAAAAAAAAAAAAQIDEQAEEiEjJDH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAIBITH/2gAMAwEAAhEDEQA/AF6K67axG9IOQBIJN2AMzvBM/ryIQT0L7ORGitFxe2DDuzidTShWVHAYsooWfmEtyI2H/9k=",
+      "source": "Unsplash",
+      "photographer": "Meg Jenson",
+      "photoUrl": "https://unsplash.com/photos/a-bed-with-pillows-nCtNbhzYVVE"
+    },
+    "product-ash-1": {
+      "src": "/images/products/product-ash-1.jpg",
+      "alt": "Gold and white candle holder",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAQb/xAAjEAABBAECBwEAAAAAAAAAAAABAAIDEQQSIQUTIjFBUXHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAD/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A6gNtaRtsm2pJHJrdI06ek0K+LMp8yVzMOVzHaXBpojwp+GjIjyZmTzcy2h3b2SPxCEJ//9k=",
+      "source": "Unsplash",
+      "photographer": "Elena Kloppenburg",
+      "photoUrl": "https://unsplash.com/photos/gold-and-white-candle-holder-C1dwlEQW-gc"
+    },
+    "product-brio-1": {
+      "src": "/images/products/product-brio-1.jpg",
+      "alt": "A lamp rests beside books and dried flowers",
+      "width": 1600,
+      "height": 2117,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAgT/xAAhEAABBAEDBQAAAAAAAAAAAAABAAIDESEEEjEFMkFhgf/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8AvyzFopqSZA8EkZrK5dbLcLtri0gYI5WdPMJIy5pabAzaz1eJksr+2xfk1yks6QQGtOqk2NvDRRN+/qEJgf/Z",
+      "source": "Unsplash",
+      "photographer": "Caroline Badran",
+      "photoUrl": "https://unsplash.com/photos/a-lamp-rests-beside-books-and-dried-flowers-l6QhSMrHfSY"
+    },
+    "product-cove-1": {
+      "src": "/images/products/product-cove-1.jpg",
+      "alt": "A close up of a chair with a white background",
+      "width": 1600,
+      "height": 1999,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACIQAAEDAwMFAAAAAAAAAAAAAAEAAhEDBBIFEyExQlFhof/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAECMf/aAAwDAQACEQMRAD8A0jbxx7fiYoVd0HiCFNFwfJTtm7IuPpTTKNETN0qvphypuJ6zCEInRrD/2Q==",
+      "source": "Unsplash",
+      "photographer": "Kevin Shek",
+      "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-chair-with-a-white-background-NWHf40nJ1J4"
+    },
+    "product-dusk-1": {
+      "src": "/images/products/product-dusk-1.jpg",
+      "alt": "White and gray abstract painting",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgUG/8QAHxAAAgEEAwEBAAAAAAAAAAAAAQIDAAQRIRIxUWET/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AOqcsYWljKkFdg9HXdOW4jABY4bgAT98rPsiJbfmyggaK95p80K3MYZC2Me6qMXqURzaIsKDjrk3Rx79q05/NjFGFVDjajdFFFMf/9k=",
+      "source": "Unsplash",
+      "photographer": "Pawel Czerwinski",
+      "photoUrl": "https://unsplash.com/photos/white-and-gray-abstract-painting-9lNoGFaNI2c"
+    },
+    "product-fen-1": {
+      "src": "/images/products/product-fen-1.jpg",
+      "alt": "Green glass bottle on white textile",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EACMQAAICAgAFBQAAAAAAAAAAAAECAwQAEQUSExQxISIyQcH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/AEm4W0cng9P6bWNx11VQANDKTTERJI8RdZCAOXwd5itUm6HvBZ0+X4cQCldplo2LFVEjcq0Z5kG9DH+D3r8IPcqjk+g0ThhjhZ7f/9k=",
+      "source": "Unsplash",
+      "photographer": "Corina Rainer",
+      "photoUrl": "https://unsplash.com/photos/green-glass-bottle-on-white-textile-fUcpBApHI60"
+    },
+    "product-lune-1": {
+      "src": "/images/products/product-lune-1.jpg",
+      "alt": "White bed pillow on bed",
+      "width": 1600,
+      "height": 2133,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIBBv/EACAQAAICAgEFAQAAAAAAAAAAAAECABEDIRIEEzFBUSL/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDqQoQbFk+oYkVyQrfiV3FTJbAn86qRlyLm6cm7ckcR8N/JGk3Y3NG25MSWHgn1EQP/2Q==",
+      "source": "Unsplash",
+      "photographer": "Liza Pooor",
+      "photoUrl": "https://unsplash.com/photos/white-bed-pillow-on-bed-51W-aLigid0"
+    },
+    "product-pebble-1": {
+      "src": "/images/products/product-pebble-1.jpg",
+      "alt": "Brown and gray stones on water",
+      "width": 1600,
+      "height": 2844,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAcABADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABQACBAb/xAAmEAACAgECBQQDAAAAAAAAAAABAgMEEQASBSExQWETFCRRMnHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAABFB/9oADAMBAAIRAxEAPwDoZIoWGSqnzoypZQ8blrIzNzUkdQABz1VqnEYYG+VE+0Z2gEOV7486zPPajCS16Z9L8MsdrZ7H7xrKFIRLIa0sE5tBiBJvY5P80lZuqI41yQ25dy4II/ek78EVD2ZroAySldx6kefvU4lEstG0W67c5Hg8tOU7H//Z",
+      "source": "Unsplash",
+      "photographer": "Sowmya A",
+      "photoUrl": "https://unsplash.com/photos/brown-and-gray-stones-on-water-qMkpDxXMu84"
+    },
+    "product-sable-1": {
+      "src": "/images/products/product-sable-1.jpg",
+      "alt": "Green plant on white and blue floral ceramic pot",
+      "width": 1600,
+      "height": 2406,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGA//EACUQAAIBAwIFBQAAAAAAAAAAAAECEQADBAUxEhMhIkEjUWGBsf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8AxyM1MFbRKyHPd8Ab0xTlXZ5bBoiY8SJFS+oC8+RajidSp7QJ4T5NUOi4q4unruXuEu5I6z7fVGW6i63iXXv2rlp1dYgTIP5TpPTshSeo3oopRj//2Q==",
+      "source": "Unsplash",
+      "photographer": "Noyo creatif",
+      "photoUrl": "https://unsplash.com/photos/green-plant-on-white-and-blue-floral-ceramic-pot-45RNRuAZVMw"
+    },
+    "product-ume-1": {
+      "src": "/images/products/product-ume-1.jpg",
+      "alt": "White ceramic mug on white table",
+      "width": 1600,
+      "height": 2405,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAEEBv/EAB4QAAEDBQEBAAAAAAAAAAAAAAEAAgMEERIhMUGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDUspwBxH04I4rc14mtLbbUQkyg3HCgEslAy85tA5kYOOvqIor/2Q==",
+      "source": "Unsplash",
+      "photographer": "Ryul Davidson",
+      "photoUrl": "https://unsplash.com/photos/white-ceramic-mug-on-white-table-tJBCXiaRS8g"
+    },
+    "room-bedroom": {
+      "src": "/images/categories/room-bedroom.jpg",
+      "alt": "White bed pillow on bed",
+      "width": 1600,
+      "height": 1067,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EABoQAQEAAwEBAAAAAAAAAAAAAAECABExUQT/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAECESH/2gAMAwEAAhEDEQA/ANaLmgqCq34YVVABIb9MR85qJDmt5dPMMdViljo//9k=",
+      "source": "Unsplash",
+      "photographer": "Lotus Design N Print",
+      "photoUrl": "https://unsplash.com/photos/white-bed-pillow-on-bed-EoTUCbv9Jrs"
+    },
+    "room-decorative-objects": {
+      "src": "/images/categories/room-decorative-objects.jpg",
+      "alt": "A wooden shelf filled with vases and other items",
+      "width": 1600,
+      "height": 2168,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAWABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMG/8QAJBABAAIBBAEDBQAAAAAAAAAAAQIDAAQREjEhExQiMjNBYXH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABYRAQEBAAAAAAAAAAAAAAAAABEAAf/aAAwDAQACEQMRAD8AtZYN/ttNCtsH5TtkgfoDvJ4MGuvVV1krF4WVSkn8R6xGMKllL1N1lJRfG+7igxIkpTqPlHaJN/D3k7rUmBdPpZV8ftQ63+kzPXNaG1Ve508DxhhjGQu3/9k=",
+      "source": "Unsplash",
+      "photographer": "mk. s",
+      "photoUrl": "https://unsplash.com/photos/a-wooden-shelf-filled-with-vases-and-other-items-mFH9FNydifw"
+    },
+    "room-dining-kitchen": {
+      "src": "/images/categories/room-dining-kitchen.jpg",
+      "alt": "A wooden table topped with white plates and a vase filled with flowers",
+      "width": 1600,
+      "height": 2000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAUABADASIAAhEBAxEB/8QAGQAAAQUAAAAAAAAAAAAAAAAAAAEDBAUG/8QAIhAAAgICAgICAwAAAAAAAAAAAQIDBAARITEFEhMiIzLw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAABACER/9oADAMBAAIRAxEAPwC2ggiiiVfhjkDcsN66PGsdsT0FnWGT1Lt1ocZApXafkYfxodp+3ueVxLKR1wnzNJL6n6OXXez0AAOcHBlZy5M1CygrAIsvsrqOj/bw8fcns2iJpC5RdKT2MMMmOVE2/9k=",
+      "source": "Unsplash",
+      "photographer": "Clay Banks",
+      "photoUrl": "https://unsplash.com/photos/a-wooden-table-topped-with-white-plates-and-a-vase-filled-with-flowers-5y71Otj5xek"
+    },
+    "room-lighting": {
+      "src": "/images/categories/room-lighting.jpg",
+      "alt": "A table with two vases and a lamp on it",
+      "width": 1600,
+      "height": 2121,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgAF/8QAJBAAAgEDAwMFAAAAAAAAAAAAAQIDAAQhBRESEyJRFDFBYXH/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAAL/xAAYEQEBAAMAAAAAAAAAAAAAAAABABEhMf/aAAwDAQACEQMRAD8Ay9JtVu7yOJm4Kx7m8Ckc+g28cY6ExYk7Hcg0Z06RI5VZ8D33+hSuK9h6YCupfkTx3zRQyyVQgQdiF7iAuCB8jxWk905j9RGqxkY4jI/aqq0m6OX/2Q==",
+      "source": "Unsplash",
+      "photographer": "Mary Skrynnikova 💛💙",
+      "photoUrl": "https://unsplash.com/photos/a-table-with-two-vases-and-a-lamp-on-it-f9mpWX2a-QU"
+    },
+    "room-living-room": {
+      "src": "/images/categories/room-living-room.jpg",
+      "alt": "Modern living room with a chic, neutral color scheme",
+      "width": 1600,
+      "height": 1200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMG/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDAAQFIRESEyJCcf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8ArlcgYriSCORn9+AVY6FHV+83SdFRd7Lb5pmTx1skMskKtFIT3LIx5JH7WeiQ35PmdtN86o4Wv//Z",
+      "source": "Unsplash",
+      "photographer": "POOJAN THANEKAR",
+      "photoUrl": "https://unsplash.com/photos/modern-living-room-with-a-chic-neutral-color-scheme--jk2BBoQxSk"
+    },
+    "room-wall-art": {
+      "src": "/images/categories/room-wall-art.jpg",
+      "alt": "Two assorted wall decors",
+      "width": 1600,
+      "height": 1167,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBv/EAB8QAAICAgMAAwAAAAAAAAAAAAECAxEAIQQSMSJBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A0kspR5DbdlfQ7HzWq/KxsHJZ2jDBfn7X1hKCUljZmYBitk7qsk4PGjj5Idb7G73hT//Z",
+      "source": "Unsplash",
+      "photographer": "Crew",
+      "photoUrl": "https://unsplash.com/photos/two-assorted-wall-decors-9u2GMRE8MdE"
+    },
+    "story-1": {
+      "src": "/images/about/story-1.jpg",
+      "alt": "A person using a knife to cut a piece of pottery",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAIhAAAgICAQMFAAAAAAAAAAAAAQIDEQAEIRIxQQUTIlFh/8QAFgEBAQEAAAAAAAAAAAAAAAAABAEC/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECMREhQf/aAAwDAQACEQMRAD8AaSaAkhkeJqbpNDuLznpVC64WXpAKUGJ5sdqH1ychH6xvQn3FmUEc9IX4n8yxBLssJG141Nkl3FKCT48msPrgpZpiWMkMVDFLogjwR2zZGN8pY20I5JZktsMMqMSs/9k=",
+      "source": "Unsplash",
+      "photographer": "Raymond Petrik",
+      "photoUrl": "https://unsplash.com/photos/a-person-using-a-knife-to-cut-a-piece-of-pottery-Gc6-JR_23oQ"
+    },
+    "story-2": {
+      "src": "/images/about/story-2.jpg",
+      "alt": "A metal object on the side of a building",
+      "width": 1600,
+      "height": 1600,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQQFBv/EACIQAAIBBAEEAwAAAAAAAAAAAAECEQADBBIhIjEyQVGhwf/EABQBAQAAAAAAAAAAAAAAAAAAAAT/xAAXEQEAAwAAAAAAAAAAAAAAAAAAARES/9oADAMBAAIRAxEAPwAPhZitec4vSVMa3zwSI/PulbmJcRl0DwNT59orVtqbZ2HHxUZEmVZz7MxRtSbT/9k=",
+      "source": "Unsplash",
+      "photographer": "Tim Johnson",
+      "photoUrl": "https://unsplash.com/photos/a-metal-object-on-the-side-of-a-building-fCmBU052M1I"
+    }
+  }
 }

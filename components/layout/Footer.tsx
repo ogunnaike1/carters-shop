@@ -28,7 +28,7 @@ export function Footer() {
       </div>
       <div className="meta mx-auto mt-12 flex max-w-[1312px] flex-col gap-2 border-t border-pearl/15 pt-6 text-xs text-pearl/65 md:mt-20 md:flex-row md:justify-between">
         <span>© 2026 {site.name}. All rights reserved.</span>
-        <span><Link href="/legal/privacy" className="hover:underline">Privacy</Link> · <Link href="/legal/terms" className="hover:underline">Terms</Link></span>
+        <span><Link href="/legal/privacy" className="hover:underline">Privacy</Link> · <Link href="/legal/terms" className="hover:underline">Terms</Link> · <Link href="/credits" className="hover:underline">Photo credits</Link></span>
       </div>
     </footer>
   );

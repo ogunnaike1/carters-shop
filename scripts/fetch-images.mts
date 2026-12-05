@@ -3,12 +3,20 @@
 //   npx tsx scripts/fetch-images.mts pick slotId=N …    → downloads full-size pick N, registers it, triggers Unsplash's download endpoint
 import { promises as fs } from "node:fs";
 import path from "node:path";
-import { slots, slotById } from "../data/image-slots";
+import { slots, slotById } from "../data/image-slots.ts";
+import { Q } from "./queries.mts";
 import { registerImage, root } from "./lib.mts";
 
-try { process.loadEnvFile(path.join(root, ".env.local")); } catch {}
-const key = process.env.UNSPLASH_ACCESS_KEY;
-if (!key) { console.error("Set UNSPLASH_ACCESS_KEY in .env.local (free at unsplash.com/developers)."); process.exit(1); }
+async function envVar(name: string) {
+  for (const f of [".env.local", ".env"]) {
+    const txt = await fs.readFile(path.join(root, f), "utf8").catch(() => "");
+    const v = txt.match(new RegExp(`^\\s*(?:export\\s+)?${name}\\s*=\\s*(.*)$`, "m"))?.[1].trim().replace(/^["']|["']$/g, "").trim();
+    if (v) return v;
+  }
+  return process.env[name]?.trim() ?? "";
+}
+const key = await envVar("UNSPLASH_ACCESS_KEY");
+if (!key) { console.error("Set UNSPLASH_ACCESS_KEY in .env.local or .env (free at unsplash.com/developers)."); process.exit(1); }
 const H = { Authorization: `Client-ID ${key}`, "Accept-Version": "v1" };
 const candFile = path.join(root, "qa/candidates.json");
 type Cand = { id: string; alt: string; by: string; page: string; thumb: string; raw: string; dl: string; w: number };
@@ -19,7 +27,7 @@ if (cmd === "search") {
   const todo = args.length ? args.map((a) => slotById(a) ?? (() => { throw new Error(`Unknown slot ${a}`); })()) : slots;
   const all: Record<string, Cand[]> = JSON.parse(await fs.readFile(candFile, "utf8").catch(() => "{}"));
   for (const s of todo) {
-    const r = await fetch(`https://api.unsplash.com/search/photos?${new URLSearchParams({ query: s.query, orientation: s.orientation, per_page: "8", content_filter: "high" })}`, { headers: H });
+    const r = await fetch(`https://api.unsplash.com/search/photos?${new URLSearchParams({ query: Q[s.id] ?? s.query, orientation: s.orientation, per_page: "10", content_filter: "high" })}`, { headers: H });
     if (!r.ok) { console.error(`${s.id}: ${r.status} ${await r.text()}`); if (r.status === 403) break; continue; }
     const j = await r.json();
     all[s.id] = (j.results as any[]).filter((p) => p.width >= s.minWidth).map((p) => ({ id: p.id, alt: p.alt_description ?? p.description ?? s.query, by: p.user.name, page: p.links.html, thumb: p.urls.small, raw: p.urls.raw, dl: p.links.download_location, w: p.width }));

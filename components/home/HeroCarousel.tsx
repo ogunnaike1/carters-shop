@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { slides } from "@/data/seed/content";
 import { Photo } from "@/components/ui/Photo";
+import { getImage } from "@/lib/data/images";
 
 const N = slides.length;
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -38,13 +39,15 @@ export function HeroCarousel() {
       onTouchEnd={(e) => { setHold(false); if (touch.current != null) { const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 50) go(i + (dx < 0 ? 1 : -1)); touch.current = null; } }}>
       {slides.map((s, n) => {
         const on = n === i;
+        const hasPhoto = !!getImage(`hero-${n + 1}`);
         return (
           <div key={s.id} role="group" aria-roledescription="slide" aria-label={`${n + 1} of ${N}`} aria-hidden={!on} className="absolute inset-0" style={{ opacity: on ? 1 : 0, transition: "opacity 1.3s ease", pointerEvents: on ? "auto" : "none" }}>
             <div className="absolute inset-0" style={{ transform: `scale(${on || reduced ? 1 : 1.08})`, transition: reduced ? "none" : "transform 8s cubic-bezier(0.22,1,0.36,1)" }}>
               <Photo slot={`hero-${n + 1}`} tone={s.wall} floor={s.floor} label={s.label} arch="center" caption="none" priority={n === 0} sizes="100vw" />
             </div>
-            <span className="meta absolute left-4 top-[84px] border border-pearl/35 px-2 py-1 text-[10px] text-pearl/75 md:left-auto md:right-5 md:top-[108px] md:px-2.5 md:py-1.5 md:text-[11px]">Photograph · {s.label}</span>
-            <div aria-hidden className="absolute inset-0 bg-scrim" />
+            {!hasPhoto && <span className="meta absolute left-4 top-[84px] border border-pearl/35 px-2 py-1 text-[10px] text-pearl/75 md:left-auto md:right-5 md:top-[108px] md:px-2.5 md:py-1.5 md:text-[11px]">Photograph · {s.label}</span>}
+            <div aria-hidden className={`absolute inset-0 ${hasPhoto ? "bg-bucktrout/30" : "bg-scrim"}`} />
+            {hasPhoto && <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-bucktrout/45 via-transparent to-bucktrout/20" />}
             <div className="absolute inset-0 flex flex-col items-start justify-end px-5 pb-[104px] pt-[110px] text-left md:items-center md:justify-center md:px-16 md:pb-[130px] md:text-center"
               style={{ opacity: on ? 1 : 0, transform: `translateY(${on ? 0 : 22}px)`, transition: `opacity .9s ease ${on ? 0.25 : 0}s, transform 1.1s cubic-bezier(.22,1,.36,1) ${on ? 0.25 : 0}s` }}>
               <p className="meta-label mb-[18px] text-[11px] tracking-[0.14em] text-pearl/90 md:mb-7 md:text-xs">{pad(n + 1)} — Carter&apos;s Shop</p>

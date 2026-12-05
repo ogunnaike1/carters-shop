@@ -24,7 +24,7 @@ export function ShopByRoom() {
         {rooms.map((r) => (
           <RevealMask key={r.slug} className={`${r.mobileSpan} ${r.span}`}>
             <Link href={`/shop?room=${encodeURIComponent(r.name)}`} className={`tile relative block overflow-hidden text-pearl ${r.mobileH} ${r.h}`} style={{ background: r.tone }}>
-              <div className="zt absolute inset-0"><Photo slot={`room-${r.slug}`} tone={r.tone} label={r.photo} sizes="(min-width:1024px) 60vw, 100vw" arch="right" /></div>
+              <div className="zt absolute inset-0"><Photo slot={`room-${r.slug}`} tone={r.tone} label={r.photo} sizes="(min-width:1024px) 60vw, 100vw" arch="right" shade="bottom" /></div>
               <div className="absolute inset-x-4 bottom-4 flex items-end justify-between lg:inset-x-7 lg:bottom-[26px]">
                 <h3 className={`font-display leading-none ${r.fs} lg:text-[44px]`}>{r.name}</h3>
                 <span className="meta hidden items-center gap-2 text-[13px] lg:flex">Explore <ArrowRight strokeWidth={1.4} className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
@@ -53,7 +53,7 @@ export function NewArrivals() {
 export function EditorialBanner() {
   return (
     <section className="relative mt-[90px] h-[560px] overflow-hidden bg-burgundy text-pearl lg:mt-[170px] lg:h-[760px]">
-      <Parallax className="absolute inset-x-0 -inset-y-[6%]"><Photo slot="banner" tone="#66151C" label="styled shelf, travertine and oak, late afternoon light" caption="tr" arch="right" sizes="100vw" /></Parallax>
+      <Parallax className="absolute inset-x-0 -inset-y-[6%]"><Photo slot="banner" tone="#66151C" label="styled shelf, travertine and oak, late afternoon light" caption="tr" arch="right" sizes="100vw" shade="left" /></Parallax>
       <div className="absolute inset-x-5 bottom-11 lg:inset-x-16 lg:bottom-auto lg:top-1/2 lg:max-w-[640px] lg:-translate-y-1/2">
         <Reveal>
           <p className="meta-label mb-[26px] hidden tracking-[0.14em] text-pearl/90 lg:block">The Carter&apos;s edit</p>

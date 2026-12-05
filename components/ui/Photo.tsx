@@ -6,17 +6,21 @@ import { cn } from "@/lib/utils/cn";
  * Photography slot. If a verified image exists in data/image-manifest.json it renders with next/image;
  * otherwise it renders the approved design's tonal placeholder (never an unverified URL).
  */
-export function Photo({ slot, tone, label, className, sizes = "100vw", priority, arch = "right", caption = "tl", floor }: {
+export function Photo({ slot, tone, label, className, sizes = "100vw", priority, arch = "right", caption = "tl", floor, shade }: {
   slot: string; tone: string; label: string; className?: string; sizes?: string; priority?: boolean;
-  arch?: "left" | "right" | "center" | "none"; caption?: "tl" | "tr" | "none"; floor?: string;
+  arch?: "left" | "right" | "center" | "none"; caption?: "tl" | "tr" | "none"; floor?: string; shade?: "bottom" | "left";
 }) {
   const img = getImage(slot);
   if (img) {
     return (
-      <Image src={img.src} alt={img.alt} fill sizes={sizes} priority={priority}
-        placeholder={img.blurDataURL ? "blur" : "empty"} blurDataURL={img.blurDataURL}
-        style={{ objectFit: "cover", objectPosition: img.focal ? `${img.focal.x}% ${img.focal.y}%` : "center" }}
-        className={className} />
+      <>
+        <Image src={img.src} alt={img.alt} fill sizes={sizes} priority={priority}
+          placeholder={img.blurDataURL ? "blur" : "empty"} blurDataURL={img.blurDataURL}
+          style={{ objectFit: "cover", objectPosition: img.focal ? `${img.focal.x}% ${img.focal.y}%` : "center" }}
+          className={className} />
+        {shade === "bottom" && <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-bucktrout/70 via-bucktrout/25 to-transparent" />}
+        {shade === "left" && <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-r from-bucktrout/75 via-bucktrout/35 to-transparent" />}
+      </>
     );
   }
   return (
