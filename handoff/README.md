@@ -1,11 +1,11 @@
 # Carter's Shop handoff
 
-1. Create an empty project folder and copy these files into it (or unzip here).
-2. Open the folder in VS Code and start Claude Code.
-3. Say: "Read README.md, HANDOFF.md and BRIEF.md fully. Follow the build phases in order. Stop at the end of Phase 2 so I can review the homepage."
+Unzip into an empty project folder, open it in VS Code, start Claude Code and paste this:
 
-Files
-- HANDOFF.md: build spec (takes precedence over BRIEF.md where they differ: new palette, centred full-screen hero)
+> Read README.md, HANDOFF.md and BRIEF.md fully. Then open every image in design/screenshots/ and read design/Main.dc.html, design/Mobile.dc.html and design/Product.dc.html. The design is already approved: build the Next.js site to match it exactly (HANDOFF.md section 0 explains how). Do not stop after setup. Complete Phases 0, 1 and 2 (the entire homepage, matching the screenshots) before pausing for my review.
+
+Contents
+- HANDOFF.md: build spec (takes precedence over BRIEF.md: new palette, centred full-screen hero, design is the source of truth)
 - BRIEF.md: original creative brief
-- palette-reference.png: the approved colour palette reference
-- Design comp (visual reference): https://claude.ai/artifact/G5CDXs1j4rzA9gdhfcUoJz
+- design/: the approved design (screenshots + source files)
+- palette-reference.png: approved colour palette reference

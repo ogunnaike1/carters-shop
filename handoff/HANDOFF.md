@@ -8,7 +8,13 @@
 
 1. **Colour palette:** use the palette in §3 (Lacey Pearl / Seaside Sand / Mexican Tile / Classic Burgundy / Bucktrout Brown), NOT the palette in BRIEF.md §2.
 2. **Hero:** full-screen (100svh) with the headline, description and CTAs **centred** over the image (§7B).
-3. **Visual reference:** an approved design comp exists as a Claude design canvas: https://claude.ai/artifact/G5CDXs1j4rzA9gdhfcUoJz (homepage desktop + mobile, product page). Match its layout, spacing and typography; its images are placeholders only.
+3. **The approved design already exists. Build THAT, do not invent a layout.** It lives in `./design/`:
+   - `design/screenshots/`: full-page renders of the approved screens. `home-desktop-01…08.png` (top to bottom; `home-desktop-FULL.png` is the whole page), `home-mobile-01…05.png`, `product-desktop.png`. **Look at every one of them before writing UI code.**
+   - `design/Main.dc.html` (desktop homepage), `design/Mobile.dc.html` (mobile homepage), `design/Product.dc.html` (product page): the design source. The markup between `<x-dc>` and `</x-dc>` is ordinary HTML with **inline styles that carry the exact sizes, spacing, colours, grid spans and font sizes**; `{{ ... }}` marks template values and `<sc-for>`/`<sc-if>` mark loops/conditions (translate them into React). The `<script>` at the bottom holds the sample data (products, rooms, collections, slide copy) and the interaction logic (hero slide state, wishlist, cart drawer). Port these faithfully to Next.js + Tailwind components.
+   - The screenshots were rendered without internet access, so the serif text looks like a generic serif. The real fonts are Cormorant Garamond / DM Sans / Manrope as specified in §3.
+   - The coloured blocks labelled "Photograph · …" are placeholders for photography. Replace them with real verified photos using §6. Product shapes (vase, bowl, lamp…) are placeholders for product photos too.
+
+**Do not stop after scaffolding.** A bare page with just the shop name is a failed result. Complete Phases 0, 1 and 2 in one go: the entire homepage (every section from the screenshots, working hero carousel, nav, mega menu, cart drawer) must be built and running before you pause for review.
 
 ---
 

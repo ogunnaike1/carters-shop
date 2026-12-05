@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Carter's Shop — Homepage, mobile</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&family=Manrope:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E5E2;color:#180D09;font-family:'DM Sans',sans-serif}
+*{box-sizing:border-box}
+h1,h2,h3,h4,p{margin:0;font-weight:400}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.sf{font-family:'Cormorant Garamond',serif;font-weight:400}
+.mt{font-family:'Manrope',sans-serif;font-weight:500}
+</style>
+</helmet>
+<div style="width:390px;background:#E9E5E2;overflow:hidden">
+
+<div class="mt" style="height:34px;background:#DAD0C9;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.03em">Thoughtful pieces for a more beautiful home.</div>
+
+<!-- HERO -->
+<header style="position:relative;height:740px;background:#5C3F36;overflow:hidden;color:#E9E5E2">
+  <div aria-hidden="true" style="position:absolute;inset:0"><div style="position:absolute;left:0;right:0;bottom:0;height:26%;background:#3D0C11"></div><div style="position:absolute;right:-6%;top:14%;width:56%;height:44%;background:rgba(233,229,226,.13);border-radius:200px 200px 0 0"></div></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;background:rgba(24,13,9,.22)"></div>
+  <nav aria-label="Main" style="position:absolute;top:0;left:0;right:0;height:68px;padding:0 16px;display:flex;align-items:center;justify-content:space-between">
+    <button aria-label="Open menu" style="width:44px;height:44px;border:0;background:none;color:#E9E5E2;margin-left:-10px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18M3 16h12"/></svg></button>
+    <a href="Mobile.dc.html" class="sf" style="font-size:23px;letter-spacing:.14em;font-weight:500">CARTER'S SHOP</a>
+    <div style="display:flex;margin-right:-10px"><button aria-label="Search" style="width:44px;height:44px;border:0;background:none;color:#E9E5E2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button><button aria-label="Open bag, 2 items" style="width:44px;height:44px;border:0;background:none;color:#E9E5E2;position:relative"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="mt" style="position:absolute;top:6px;right:4px;min-width:16px;height:16px;border-radius:8px;background:#E9E5E2;color:#180D09;font-size:10px;font-weight:600;display:flex;align-items:center;justify-content:center">2</span></button></div>
+  </nav>
+  <span class="mt" style="position:absolute;top:84px;left:16px;font-size:10px;letter-spacing:.06em;color:rgba(233,229,226,.75);border:1px solid rgba(233,229,226,.35);padding:4px 8px">Photograph · living room, morning light</span>
+  <div style="position:absolute;left:20px;right:20px;bottom:104px">
+    <p class="mt" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;color:rgba(233,229,226,.88)">01 — Carter's Shop</p>
+    <h1 class="sf" style="font-size:54px;line-height:.98;letter-spacing:-.01em;margin-bottom:18px">Make Room for Beautiful Living.</h1>
+    <p style="font-size:16px;line-height:1.55;margin-bottom:28px;color:rgba(233,229,226,.94)">Thoughtfully selected pieces that make every space feel more like home.</p>
+    <a href="#" style="display:flex;align-items:center;justify-content:center;height:52px;background:#E9E5E2;color:#180D09;font-size:15px;font-weight:500">Explore the Collection</a>
+  </div>
+  <div style="position:absolute;left:20px;right:20px;bottom:36px;display:flex;align-items:center;gap:8px"><span style="flex:1;height:2px;background:#E9E5E2"></span><span style="flex:1;height:2px;background:rgba(233,229,226,.38)"></span><span style="flex:1;height:2px;background:rgba(233,229,226,.38)"></span><span style="flex:1;height:2px;background:rgba(233,229,226,.38)"></span><span class="mt" style="font-size:11px;margin-left:8px">01/04</span></div>
+</header>
+
+<!-- ROOMS -->
+<section style="padding:80px 20px 0">
+  <p class="mt" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#62544E;margin-bottom:14px">Shop by room</p>
+  <h2 class="sf" style="font-size:42px;line-height:1;margin-bottom:28px">Every room, considered.</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+    <sc-for list="{{rooms}}" as="r" hint-placeholder-count="6">
+      <a href="#" style="grid-column:span {{r.span}};height:{{r.h}}px;position:relative;background:{{r.tone}};color:#E9E5E2;display:block;overflow:hidden">
+        <div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:28%;background:rgba(24,13,9,.22)"></div>
+        <div aria-hidden="true" style="position:absolute;right:12%;top:12%;width:34%;height:44%;background:rgba(233,229,226,.12);border-radius:100px 100px 0 0"></div>
+        <div style="position:absolute;left:16px;right:16px;bottom:16px"><h3 class="sf" style="font-size:{{r.fs}}px;line-height:1">{{r.name}}</h3><span class="mt" style="font-size:12px;display:inline-block;margin-top:8px;border-bottom:1px solid rgba(233,229,226,.7)">Explore</span></div>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section style="padding:90px 0 0">
+  <div style="padding:0 20px;display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:24px"><h2 class="sf" style="font-size:42px;line-height:1">New arrivals</h2><a href="#" style="font-size:14px;border-bottom:1px solid #180D09;padding-bottom:2px">View all</a></div>
+  <div style="padding:0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px">
+    <sc-for list="{{products}}" as="p" hint-placeholder-count="4">
+      <article>
+        <div style="position:relative;aspect-ratio:4/5;background:#F4F1EF;overflow:hidden">
+          <div aria-hidden="true" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:17%">
+            <sc-if value="{{p.isVase}}"><div style="width:14%;height:13%;background:{{p.c1}};border-radius:4px 4px 0 0"></div><div style="width:42%;height:34%;background:{{p.c1}};border-radius:50% 50% 46% 46%/58% 58% 42% 42%"></div></sc-if>
+            <sc-if value="{{p.isBowl}}"><div style="width:58%;height:17%;background:{{p.c1}};border-radius:4px 4px 90px 90px/4px 4px 70px 70px;border-top:4px solid {{p.c2}}"></div></sc-if>
+            <sc-if value="{{p.isPillow}}"><div style="width:56%;aspect-ratio:1/1;background:{{p.c1}};border-radius:15%"></div></sc-if>
+            <sc-if value="{{p.isMirror}}"><div style="width:38%;height:52%;background:#EDE8E5;border:6px solid {{p.c1}};border-radius:999px 999px 4px 4px"></div></sc-if>
+            <div style="width:52%;height:3%;background:rgba(24,13,9,.13);border-radius:50%;margin-top:-1%;position:relative;z-index:-1"></div>
+          </div>
+          <button aria-label="Save {{p.name}} to wishlist" style="position:absolute;top:2px;right:2px;width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#180D09" stroke-width="1.3" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg></button>
+          <button aria-label="Quick add {{p.name}}" style="position:absolute;right:8px;bottom:8px;width:44px;height:44px;border:0;background:#66151C;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+        <p class="mt" style="font-size:11px;color:#62544E;margin:12px 0 4px">{{p.type}}</p>
+        <h3 style="font-size:14px;font-weight:500;line-height:1.35;margin-bottom:4px">{{p.name}}</h3>
+        <p class="mt" style="font-size:13px">{{p.price}}</p>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section style="margin-top:90px;position:relative;height:560px;background:#66151C;color:#E9E5E2;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:28%;background:rgba(24,13,9,.25)"></div><div aria-hidden="true" style="position:absolute;right:-6%;top:6%;width:60%;height:44%;background:rgba(233,229,226,.12);border-radius:200px 200px 0 0"></div>
+  <div style="position:absolute;left:20px;right:20px;bottom:44px"><h2 class="sf" style="font-size:56px;line-height:.98;letter-spacing:-.01em;margin-bottom:16px">Your Home, Your Story.</h2><p style="font-size:16px;line-height:1.55;margin-bottom:26px;color:rgba(233,229,226,.94)">Beautiful objects. Thoughtful details. Spaces that feel like you.</p><a href="#" style="display:flex;align-items:center;justify-content:center;height:52px;background:#E9E5E2;color:#180D09;font-size:15px;font-weight:500">Explore Our Collection</a></div>
+</section>
+
+<!-- STORY -->
+<section style="padding:90px 20px 0">
+  <div aria-hidden="true" style="position:relative;height:380px;margin-bottom:36px"><div style="position:absolute;left:0;top:0;width:80%;height:100%;background:#7B4F3F"></div><div style="position:absolute;right:0;bottom:-24px;width:44%;height:42%;background:#C18E73;border:8px solid #E9E5E2"></div></div>
+  <p class="mt" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#62544E;margin-bottom:14px">Our story</p>
+  <h2 class="sf" style="font-size:46px;line-height:1;margin-bottom:20px">Beauty Lives in the Details.</h2>
+  <p style="font-size:16px;line-height:1.65;color:#46372F;margin-bottom:22px">Carter's Shop brings together thoughtfully selected home accessories designed to add personality, warmth and character to everyday spaces.</p>
+  <a href="#" style="font-size:15px;font-weight:500;border-bottom:1px solid #180D09;padding-bottom:3px">Read our story</a>
+</section>
+
+<!-- COLLECTIONS -->
+<section style="padding:90px 0 0">
+  <h2 class="sf" style="font-size:42px;line-height:1;padding:0 20px;margin-bottom:24px">Curated collections</h2>
+  <div style="display:flex;gap:12px;padding:0 20px;overflow-x:auto">
+    <sc-for list="{{collections}}" as="c" hint-placeholder-count="4">
+      <a href="#" style="flex:none;width:280px;display:block"><div aria-hidden="true" style="height:360px;background:{{c.tone}};position:relative"><div style="position:absolute;left:0;right:0;bottom:0;height:26%;background:rgba(24,13,9,.2)"></div></div><h3 class="sf" style="font-size:28px;line-height:1.05;margin:14px 0 6px">{{c.name}}</h3><p style="font-size:14px;line-height:1.5;color:#62544E">{{c.desc}}</p></a>
+    </sc-for>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section style="padding:90px 20px 0">
+  <h2 class="sf" style="font-size:42px;line-height:1;margin-bottom:24px">The Journal</h2>
+  <sc-for list="{{journal}}" as="j" hint-placeholder-count="3">
+    <a href="#" style="display:block;margin-bottom:32px"><div aria-hidden="true" style="height:{{j.h}}px;background:{{j.tone}}"></div><p class="mt" style="font-size:11px;color:#62544E;margin:14px 0 6px">{{j.meta}}</p><h3 class="sf" style="font-size:28px;line-height:1.05">{{j.title}}</h3></a>
+  </sc-for>
+</section>
+
+<!-- NEWSLETTER -->
+<section style="margin-top:56px;background:#DAD0C9;padding:72px 20px;text-align:center">
+  <h2 class="sf" style="font-size:42px;line-height:1;margin-bottom:16px">A Little More Beauty in Your Inbox.</h2>
+  <p style="font-size:15px;line-height:1.6;color:#46372F;margin-bottom:28px">Get inspired by beautiful spaces, new arrivals, and thoughtfully curated collections.</p>
+  <label for="mem" style="position:absolute;left:-9999px">Email address</label>
+  <input id="mem" type="email" placeholder="Your email address" style="width:100%;height:54px;padding:0 16px;border:1px solid rgba(24,13,9,.35);background:#fff;font-family:'DM Sans',sans-serif;font-size:15px;border-radius:0;margin-bottom:10px">
+  <button style="width:100%;height:54px;border:0;background:#66151C;color:#fff;font-size:15px;font-weight:500">Subscribe</button>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#180D09;color:#E9E5E2;padding:56px 20px 32px">
+  <p class="sf" style="font-size:28px;letter-spacing:.14em;font-weight:500;margin-bottom:14px">CARTER'S SHOP</p>
+  <p style="font-size:14px;line-height:1.65;color:rgba(233,229,226,.74);margin-bottom:28px">A curated collection of home accessories, chosen for warmth, character and quiet good taste.</p>
+  <sc-for list="{{footer}}" as="f" hint-placeholder-count="4">
+    <div style="border-top:1px solid rgba(233,229,226,.16);padding:18px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px"><span>{{f}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(233,229,226,.7)" stroke-width="1.4" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></div>
+  </sc-for>
+  <div style="display:flex;gap:22px;font-size:14px;margin:26px 0 30px;border-top:1px solid rgba(233,229,226,.16);padding-top:24px"><a href="https://www.instagram.com">Instagram</a><a href="https://www.pinterest.com">Pinterest</a><a href="https://www.facebook.com">Facebook</a></div>
+  <p class="mt" style="font-size:11px;color:rgba(233,229,226,.62)">© 2026 Carter's Shop. All rights reserved.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":6900}}'>
+class Component extends DCLogic {
+  renderVals(){
+    return {
+      rooms:[
+        {name:'Living Room',span:2,h:380,fs:36,tone:'#6E5A50'},
+        {name:'Bedroom',span:1,h:260,fs:26,tone:'#8A5A48'},
+        {name:'Dining & Kitchen',span:1,h:260,fs:26,tone:'#7B4F3F'},
+        {name:'Lighting',span:1,h:260,fs:26,tone:'#3A2420'},
+        {name:'Decorative Objects',span:1,h:260,fs:26,tone:'#66151C'},
+        {name:'Wall & Art',span:2,h:220,fs:36,tone:'#5C3F36'}
+      ],
+      products:[
+        {name:'Sora Ceramic Vase',type:'Vases',price:'$68',isVase:true,c1:'#DCCDC3'},
+        {name:'Nilo Stoneware Bowl',type:'Decorative Bowls',price:'$54',isBowl:true,c1:'#E6DAD2',c2:'#C18E73'},
+        {name:'Tessa Linen Cushion',type:'Throw Pillows',price:'$59',isPillow:true,c1:'#CDB8AB'},
+        {name:'Oren Arched Mirror',type:'Mirrors',price:'$289',isMirror:true,c1:'#4A2E28'}
+      ],
+      collections:[
+        {name:'The Quiet Living Collection',desc:'Stone, pale oak and still silhouettes.',tone:'#6E5A50'},
+        {name:'Objects of Interest',desc:'Sculptural pieces that start the conversation.',tone:'#3A2420'},
+        {name:'The Soft Living Edit',desc:'Linen, wool and bouclé layered for comfort.',tone:'#6E5A50'},
+        {name:'Everyday Elegance',desc:'Tableware and trays for the daily ritual.',tone:'#66151C'}
+      ],
+      journal:[
+        {title:'How to Style Your Living Room with Decorative Objects',meta:'Styling · 6 min read',h:240,tone:'#6E5A50'},
+        {title:'The Art of Creating a Warm and Inviting Home',meta:'Living · 5 min read',h:200,tone:'#8A5A48'},
+        {title:'Small Details That Make a Big Difference',meta:'Details · 4 min read',h:200,tone:'#7B4F3F'}
+      ],
+      footer:['Shop','Customer Support','About Carter\'s Shop','Legal']
+    };
+  }
+}
+</script>
+</body>
+</html>

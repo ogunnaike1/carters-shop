@@ -60,7 +60,6 @@ body {
 .section-y { padding-block: 96px; }
 @media (min-width: 1024px) { .section-y { padding-block: 160px; } }
 
-.font-display { letter-spacing: -0.01em; }
 .display-xl { font-family: var(--font-display); font-size: var(--text-display-xl); line-height: 0.95; letter-spacing: -0.01em; font-weight: 400; }
 .display-l { font-family: var(--font-display); font-size: var(--text-display-l); line-height: 1; font-weight: 400; }
 .display-m { font-family: var(--font-display); font-size: var(--text-display-m); line-height: 1.1; font-weight: 400; }
@@ -84,3 +83,8 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+@keyframes pop { 0% { transform: scale(0.7); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+@keyframes bar-fill { from { width: 0; } to { width: 100%; } }
+.tile .zt { transition: transform 1.2s var(--ease-editorial); }
+.tile:hover .zt, .tile:focus-visible .zt { transform: scale(1.045); }

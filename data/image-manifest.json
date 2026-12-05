@@ -1,0 +1,4 @@
+{
+  "_readme": "Single source of truth for photography. A slot with no entry renders the design's tonal placeholder. Add only files that exist in public/images and were checked by scripts/verify-images.ts. Never add an unverified URL.",
+  "images": {}
+}
