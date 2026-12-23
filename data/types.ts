@@ -1,7 +1,7 @@
 export type ProductType =
   | "Vases" | "Table Lamps" | "Decorative Bowls" | "Wall Art" | "Sculptures" | "Throw Pillows"
   | "Blankets & Throws" | "Ceramics" | "Mirrors" | "Trays" | "Candle Holders" | "Planters"
-  | "Candles" | "Gift Sets" | "Glassware" | "Pendant Lights" | "Rugs" | "Tableware" | "Storage" | "Clocks" | "Decorative Objects";
+  | "Candles" | "Gift Sets" | "Glassware" | "Pendant Lights" | "Kitchen Faucets" | "Kitchen Tools" | "Rugs" | "Tableware" | "Storage" | "Clocks" | "Decorative Objects";
 export type Room = "Living Room" | "Bedroom" | "Dining & Kitchen" | "Lighting" | "Decorative Objects" | "Wall & Art";
 export type CollectionSlug = "quiet-living" | "objects-of-interest" | "soft-living" | "everyday-elegance";
 

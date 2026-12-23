@@ -27,7 +27,7 @@ export const collections = [
 export const journal = articles.slice(0, 3).map((a) => ({ slug: a.slug, title: a.title, meta: `${a.category} · ${a.readMins} min read`, tone: a.tone, photo: a.photo }));
 
 export const homeIds = {
-  arrivals: ["petal", "selene", "oro", "verre"],
+  arrivals: ["cascade", "rosa", "rollo", "twirl"],
   sellers: ["noor", "linea", "mara", "linenpair"],
   featured: "ribbed",
 } as const;

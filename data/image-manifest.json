@@ -229,6 +229,14 @@
       "photographer": "Caroline Badran",
       "photoUrl": "https://unsplash.com/photos/a-lamp-rests-beside-books-and-dried-flowers-l6QhSMrHfSY"
     },
+    "product-cascade-1": {
+      "src": "/images/products/product-cascade-1.jpg",
+      "alt": "Gunmetal pull-out kitchen faucet with a waterfall outlet beside a white sink",
+      "width": 600,
+      "height": 536,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgQG/8QAIhAAAgEEAgEFAAAAAAAAAAAAAQIDAAQRIQUTMRIyQVGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwDQcZmbpguwZOiEBWcZDMSd7+cCnZDEJUaCu6gfQDGhHE7QyI0jASDyp2DUvGvc21w1rcukilj6GXzn3HP7QMt//9k=",
+      "source": "Supplied by the shop owner"
+    },
     "product-cove-1": {
       "src": "/images/products/product-cove-1.jpg",
       "alt": "A close up of a chair with a white background",
@@ -415,6 +423,22 @@
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIDBAX/xAAgEAABBAIBBQAAAAAAAAAAAAABAAIDERIhMSJRcoGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A1YOiHEc1SZm2V6SmRrWuLiE8RGOV2OQe9qaivccxcxpNkUd7UrzoeQ+oQiF//9k=",
       "source": "Supplied by the shop owner"
     },
+    "product-rollo-1": {
+      "src": "/images/products/product-rollo-1.jpg",
+      "alt": "Three cream rolling egg racks filled with brown eggs on a kitchen counter",
+      "width": 718,
+      "height": 638,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwIF/8QAIRAAAgEDBAMBAAAAAAAAAAAAAQIEAAMREhMhUSMxccH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAES/9oADAMBAAIRAxEAPwDSvX5MweW4VXGrHQ+UVrcjWtLuhx2MGjmyH3ZRwjIlrSQw5GSPRH7Uyr7PNUBcMeWUsStBTGlH/9k=",
+      "source": "Supplied by the shop owner"
+    },
+    "product-rosa-1": {
+      "src": "/images/products/product-rosa-1.jpg",
+      "alt": "High-arc spring kitchen faucet in rose gold and matte black with a pull-down sprayer",
+      "width": 718,
+      "height": 717,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQG/8QAIRAAAwACAQMFAAAAAAAAAAAAAQIDBBEABSFBEhQxUaH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A19Ze5yai1XWU1UKEcpokbLEj58a4uBVr4GPVztnmCT9nXDnFlz8ujrtWVPQSPIB3r85L0KZpgY9qRvj0VdFGYgP2Hcjgf//Z",
+      "source": "Supplied by the shop owner"
+    },
     "product-sable-1": {
       "src": "/images/products/product-sable-1.jpg",
       "alt": "Green plant on white and blue floral ceramic pot",
@@ -472,6 +496,14 @@
       "source": "Unsplash",
       "photographer": "Thom Milkovic",
       "photoUrl": "https://unsplash.com/photos/black-throw-pillow-on-white-couch-pZ1wkFNndHg"
+    },
+    "product-twirl-1": {
+      "src": "/images/products/product-twirl-1.jpg",
+      "alt": "Three stainless steel semi-automatic push whisks in different sizes",
+      "width": 718,
+      "height": 638,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMFBv/EACIQAAEDBAICAwAAAAAAAAAAAAECAxEABBIhEzEjUWFxkf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEAAwAAAAAAAAAAAAAAAAABAAIR/9oADAMBAAIRAxEAPwDS2dnc2962rEBpKVBXkmdCNfc1QIdciVcY0YHfyKSG+B5xfK4tS8csvQnqjtnFuFRUo6A/TujUwis6z//Z",
+      "source": "Supplied by the shop owner"
     },
     "product-ume-1": {
       "src": "/images/products/product-ume-1.jpg",

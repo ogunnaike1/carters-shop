@@ -44,6 +44,11 @@ export const slots: Slot[] = [
   { id: "product-oro-1", dir: "products", query: "sculptural object", orientation: "portrait", minWidth: 800, note: "owner-supplied" },
   { id: "product-verre-1", dir: "products", query: "carafe glasses", orientation: "portrait", minWidth: 800, note: "owner-supplied" },
   { id: "product-arco-1", dir: "products", query: "pendant light", orientation: "portrait", minWidth: 800, note: "owner-supplied" },
+  // Owner-supplied supplier photos (cropped from listing screenshots, so lower resolution).
+  { id: "product-cascade-1", dir: "products", query: "waterfall kitchen faucet", orientation: "squarish", minWidth: 500, note: "owner-supplied" },
+  { id: "product-rosa-1", dir: "products", query: "pull-down kitchen faucet", orientation: "squarish", minWidth: 500, note: "owner-supplied" },
+  { id: "product-rollo-1", dir: "products", query: "egg storage rack", orientation: "squarish", minWidth: 500, note: "owner-supplied" },
+  { id: "product-twirl-1", dir: "products", query: "push whisk", orientation: "squarish", minWidth: 500, note: "owner-supplied" },
   ...prod("ume", "espresso cup ceramic"),
   ...prod("pebble", "polished stones"),
   ...prod("lune", "round wall mirror"),
